@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>오늘의 자취·생활 핫딜 ⚡</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --card: #141821;
+    --card-hover: #1a202c;
+    --border: rgba(255, 255, 255, 0.08);
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #ffe600;
+    --accent-text: #0b0d12;
+    --toss: #3182f6;
+    --coupang: #e62e2d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.45;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px 16px calc(36px + env(safe-area-inset-bottom));
+  }
+  .hero {
+    background: linear-gradient(145deg, #171c28 0%, #10131c 100%);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 20px 18px;
+    margin-bottom: 14px;
+  }
+  .hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    background: var(--accent);
+    color: var(--accent-text);
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    font-weight: 900;
+    flex-shrink: 0;
+  }
+  .title {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .sub {
+    margin: 2px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .threads-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 13px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 12.5px;
+    font-weight: 700;
+    border: 1px solid var(--border);
+  }
+  .meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+    flex-wrap: wrap;
+  }
+  .live-dot {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .live-dot::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .search {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+  }
+  .search:focus { border-color: rgba(255, 230, 0, 0.5); }
+  .tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    flex: 0 0 auto;
+    padding: 8px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .tab.active {
+    background: var(--accent);
+    color: var(--accent-text);
+    border-color: var(--accent);
+  }
+  .list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 600px) {
+    .list { grid-template-columns: 1fr 1fr; }
+  }
+  .deal {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .deal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: -0.01em;
+  }
+  .badge.toss { background: rgba(49, 130, 246, 0.18); color: #7bb2ff; }
+  .badge.coupang { background: rgba(230, 46, 45, 0.18); color: #ff8585; }
+  .tag {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .deal-name {
+    margin: 6px 0 4px;
+    font-size: 15.5px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+  .deal-price {
+    font-size: 20px;
+    font-weight: 900;
+    color: var(--accent);
+    letter-spacing: -0.02em;
+  }
+  .deal-unit {
+    margin-top: 3px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .buy-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 11px 12px;
+    border-radius: 11px;
+    background: var(--accent);
+    color: var(--accent-text);
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 800;
+  }
+  .notice {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+  .empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 36px 16px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <div class="brand">
+        <div class="logo">⚡</div>
+        <div>
+          <h1 class="title">오늘의 자취·생활 핫딜</h1>
+          <p class="sub">@hotdeal.zip · 단가 계산 끝난 특가 모음</p>
+        </div>
+      </div>
+      <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
+    </div>
+    <div class="meta-row">
+      <span class="live-dot">수시 업데이트 · 2026.12.07 19:33 기준</span>
+      <span id="countText">총 24개 특가</span>
+    </div>
+  </header>
+
+  <section class="controls">
+    <input id="searchInput" class="search" type="search" placeholder="상품명 검색 (예: 삼겹살, 생수, 구운란, 세제)" aria-label="상품 검색">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-cat="all" type="button">전체</button>
+      <button class="tab" data-cat="meat" type="button">🥩 고기·단백질</button>
+      <button class="tab" data-cat="living" type="button">🛒 생필품·주방</button>
+      <button class="tab" data-cat="produce" type="button">🍎 과일·식재료</button>
+      <button class="tab" data-cat="snack" type="button">🍪 과자·간식</button>
+      <button class="tab" data-cat="drink" type="button">🥤 생수·음료</button>
+    </div>
+  </section>
+
+  <main id="dealList" class="list"></main>
+
+  <footer class="notice">
+    · 쿠팡파트너스 및 토스쇼핑 쉐어링크 활동으로 일정액의 수수료를 제공받을 수 있습니다.<br>
+    · 카드 할인·와우 쿠폰 적용 기준가이며, 인기 딜은 조기 품절되거나 가격이 변동될 수 있습니다.
+  </footer>
+</div>
+
+<script>
+const DEALS = [
+  { cat: "living", store: "coupang", storeLabel: "쿠팡 특가", tag: "뷰티·생필품", name: "홀리카홀리카 레스온스킨 에센스 패드 120매입×3통", price: "21,600원", unit: "장당 60원 · 와우 무료배송 · 평점 5", url: "https://link.coupang.com/a/jhO9PIdz7Q" },
+  { cat: "meat", store: "coupang", storeLabel: "쿠팡 특가", tag: "고기 특가", name: "곰곰 대패 우삼겹 (냉동) 500g×4개 (2kg)", price: "27,400원", unit: "100g당 1,370원 · 로켓프레시 무료배송", url: "https://link.coupang.com/a/jhMJ0sCM1s" },
+  { cat: "produce", store: "coupang", storeLabel: "쿠팡 특가", tag: "면·식재료", name: "데체코 링귀니 파스타면 1kg×3개", price: "13,160원", unit: "100g당 439원 · 무료배송", url: "https://link.coupang.com/a/jhMQcOc3Nc" },
+  { cat: "produce", store: "coupang", storeLabel: "쿠팡 특가", tag: "라면·식재료", name: "틈새라면 빨계떡 120g×5봉", price: "3,300원", unit: "봉당 660원 · 쿠폰 적용 · 무료배송", url: "https://link.coupang.com/a/jhMUEvfWwe" },
+  { cat: "drink", store: "coupang", storeLabel: "쿠팡 특가", tag: "음료 특가", name: "해태htb 포도봉봉 340ml×24개", price: "10,800원", unit: "캔당 450원 · 100ml당 132원 · 무료배송", url: "https://link.coupang.com/a/jhKJu3PdsW" },
+  { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "과자 특가", name: "크라운 빅파이 딸기 324g×2개", price: "5,370원", unit: "10g당 83원 · 쿠폰 적용 · 무료배송", url: "https://link.coupang.com/a/jhKQt0Y0se" },
+  { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "간식 특가", name: "몽쉘 생크림 케이크 카카오 408g", price: "3,320원", unit: "10g당 81원 · 쿠폰 적용 · 무료배송", url: "https://link.coupang.com/a/jhKULd02tE" },
+  { cat: "meat", store: "toss", storeLabel: "토스 하루특가", tag: "인기 TOP 1", name: "파파네정육점 통삼겹살 수육용 2kg (1kg×2)", price: "14,900원", unit: "kg당 7,450원 · 무료배송 · 평점 4.3", url: "https://toss.shopping/_m/drR0cUhg" },
+  { cat: "meat", store: "toss", storeLabel: "토스 하루특가", tag: "인기 TOP 2", name: "달구벌 돼지 생막창 세트 1kg (500g×2봉)", price: "10,900원", unit: "kg당 10,900원 · 무료배송 · 평점 4.7", url: "https://toss.shopping/_m/7WmTMiUB" },
+  { cat: "meat", store: "toss", storeLabel: "토스 하루특가", tag: "인기 TOP 3", name: "맛꾼 구운란 대란 30구", price: "10,900원", unit: "개당 363원 · 무료배송 · 평점 4.7", url: "https://toss.shopping/_m/tdMgpS29" },
+  { cat: "meat", store: "toss", storeLabel: "토스 하루특가", tag: "고기 특가", name: "구이삼 소곱창 모둠 한판 610g", price: "11,100원", unit: "100g당 1,820원 · 무료배송 · 평점 4.6", url: "https://toss.shopping/_m/HV6pusDq" },
+  { cat: "meat", store: "toss", storeLabel: "토스 하루특가", tag: "고기 특가", name: "갈매기살 1kg", price: "12,990원", unit: "kg당 12,990원 · 무료배송 · 평점 4.1", url: "https://toss.shopping/_m/JNqJIfV7" },
+  { cat: "meat", store: "coupang", storeLabel: "쿠팡 특가", tag: "단백질 쟁여템", name: "서동 맛에 반했닭 저당 닭다리살 100g×20팩", price: "25,910원", unit: "팩당 1,296원 · 와우 무료배송", url: "https://link.coupang.com/a/jhyEJ4Pu7o" },
+
+  { cat: "living", store: "toss", storeLabel: "토스 하루특가", tag: "생필품", name: "터치 라이트 실내건조 캡슐세제 120개입", price: "6,500원", unit: "개당 54원 · 무료배송 · 평점 4.7", url: "https://toss.shopping/_m/lSFM7xQd" },
+  { cat: "living", store: "toss", storeLabel: "토스 하루특가", tag: "생필품", name: "올챌린지 3겹 키친타월 100매×9개", price: "6,900원", unit: "개당 767원 · 무료배송 · 평점 4.7", url: "https://toss.shopping/_m/zE8YT675" },
+  { cat: "living", store: "toss", storeLabel: "토스 하루특가", tag: "생필품", name: "땡큐 오리지널 물티슈 100매×20개", price: "9,900원", unit: "개당 495원 · 30일 내 최저가", url: "https://toss.shopping/_m/5TLc61U2" },
+  { cat: "living", store: "toss", storeLabel: "토스 하루특가", tag: "주방용품", name: "테팔 셰프드 프랑스 궁중팬 28cm", price: "19,990원", unit: "무료배송 · 내일 도착 · 평점 4.6", url: "https://toss.shopping/_m/vTqfnuZ7" },
+  { cat: "living", store: "toss", storeLabel: "토스 하루특가", tag: "자취방 케어", name: "수뜰리에 퍼퓸 고체 탈취제 밤쉘향 310g×2", price: "9,900원", unit: "개당 4,950원 · 무료배송 · 평점 4.7", url: "https://toss.shopping/_m/NuNMeEsa" },
+
+  { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "간식 특가", name: "롯데카스타드 오리지널 230g", price: "2,810원", unit: "100g당 1,222원 · 쿠폰 적용 · 무료배송", url: "https://link.coupang.com/a/jhGrrQdqLI" },
+  { cat: "drink", store: "toss", storeLabel: "토스 하루특가", tag: "생수 쟁여템", name: "에브리워터 무라벨 생수 2L×24병", price: "10,640원", unit: "L당 443원 · 내일 출발 · 평점 4.7", url: "https://toss.shopping/_m/BrXx00X2" },
+  { cat: "drink", store: "toss", storeLabel: "토스 하루특가", tag: "음료", name: "할리스 시그니처 아메리카노 550ml×24캔", price: "21,900원", unit: "캔당 912원 · 무료배송 · 평점 4.8", url: "https://toss.shopping/_m/HVQMImqz" },
+  { cat: "produce", store: "toss", storeLabel: "토스 하루특가", tag: "식재료", name: "이스트밸리 트리플 슈레드 치즈 1kg", price: "13,030원", unit: "100g당 1,303원 · 무료배송 · 평점 4.7", url: "https://toss.shopping/_m/FPian1ee" },
+  { cat: "produce", store: "toss", storeLabel: "토스 하루특가", tag: "과일", name: "서귀포 조생 감귤 최고 15Brix 10kg", price: "11,800원", unit: "kg당 1,180원 · 평점 4.3", url: "https://toss.shopping/_m/nAKPDFxp" },
+  { cat: "produce", store: "toss", storeLabel: "토스 하루특가", tag: "과일", name: "경북 부사 사과 랜덤과 5kg", price: "10,980원", unit: "kg당 2,196원 · 평점 4.5", url: "https://toss.shopping/_m/Xdjdoajo" },
+  { cat: "snack", store: "toss", storeLabel: "토스 하루특가", tag: "안주·간식", name: "리프레쉬 맥반석 조미구운 오징어 300g", price: "13,680원", unit: "100g당 4,560원 · 30일 내 최저가", url: "https://toss.shopping/_m/HFwqqyQr" },
+  { cat: "snack", store: "toss", storeLabel: "토스 하루특가", tag: "간식", name: "꿀이구마 호박 찹쌀 약과 30g×20개", price: "5,900원", unit: "개당 295원 · 무료배송 · 평점 4.6", url: "https://toss.shopping/_m/7NG3AbMA" },
+  { cat: "produce", store: "coupang", storeLabel: "쿠팡 특가", tag: "라면·식재료", name: "팔도 바지락 짬뽕 120g×4봉", price: "3,480원", unit: "봉당 870원 · 와우 쿠폰 · 무료배송", url: "https://link.coupang.com/a/jhgiEFsBmm" },
+  { cat: "drink", store: "coupang", storeLabel: "쿠팡 특가", tag: "음료", name: "환타 제로 오렌지 190ml×30캔", price: "12,710원", unit: "캔당 424원 · 와우 무료배송", url: "https://link.coupang.com/a/jhyF96WhFI" },
+  { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "과자", name: "포카칩 오리지널 66g×6봉", price: "6,180원", unit: "봉당 1,030원 · 쿠폰 적용 · 무료배송", url: "https://link.coupang.com/a/jhsxHg8ipE" },
+  { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "과자", name: "오리온 오징어 땅콩 98g×4봉", price: "3,560원", unit: "봉당 890원 · 무료배송", url: "https://link.coupang.com/a/jhvAbiSjdI" },
+  { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "과자", name: "오리온 왕꿈틀이 67g×10봉", price: "5,470원", unit: "봉당 547원 · 무료배송", url: "https://link.coupang.com/a/jhyHCghFV6" }
+];
+
+let activeCat = "all";
+const listEl = document.getElementById("dealList");
+const countEl = document.getElementById("countText");
+const searchEl = document.getElementById("searchInput");
+
+function render() {
+  const q = searchEl.value.trim().toLowerCase();
+  const filtered = DEALS.filter((d) => {
+    if (activeCat !== "all" && d.cat !== activeCat) return false;
+    if (q && !d.name.toLowerCase().includes(q) && !d.unit.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  countEl.textContent = `총 ${filtered.length}개 특가`;
+  listEl.innerHTML = "";
+  if (filtered.length === 0) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "찾으시는 상품이 아직 없어요. 다른 검색어나 탭을 눌러보세요!";
+    listEl.appendChild(empty);
+    return;
+  }
+  filtered.forEach((d) => {
+    const card = document.createElement("article");
+    card.className = "deal";
+
+    const top = document.createElement("div");
+    const head = document.createElement("div");
+    head.className = "deal-head";
+
+    const badge = document.createElement("span");
+    badge.className = `badge ${d.store}`;
+    badge.textContent = d.storeLabel;
+
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = d.tag;
+
+    head.appendChild(badge);
+    head.appendChild(tag);
+
+    const name = document.createElement("h2");
+    name.className = "deal-name";
+    name.textContent = d.name;
+
+    const price = document.createElement("div");
+    price.className = "deal-price";
+    price.textContent = d.price;
+
+    const unit = document.createElement("div");
+    unit.className = "deal-unit";
+    unit.textContent = d.unit;
+
+    top.appendChild(head);
+    top.appendChild(name);
+    top.appendChild(price);
+    top.appendChild(unit);
+
+    const link = document.createElement("a");
+    link.className = "buy-btn";
+    link.href = d.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "보러가기 →";
+
+    card.appendChild(top);
+    card.appendChild(link);
+    listEl.appendChild(card);
+  });
+}
+
+document.querySelectorAll(".tab").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeCat = btn.dataset.cat;
+    render();
+  });
+});
+
+searchEl.addEventListener("input", render);
+render();
+</script>
+</body>
+</html>
