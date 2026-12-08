@@ -261,7 +261,7 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.08 14:10 기준</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.09 08:40 기준</span>
       <span id="countText">총 37개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
@@ -290,41 +290,27 @@
 
 <script>
 const DEALS = [
-  { cat: "produce", best: true, store: "toss", storeLabel: "토스 추천", tag: "반찬·김치", name: "순 프리미엄 깍두기 2kg", price: "9,234원", unit: "100g당 462원 · 평점 4.6 · 후기 518개 · 내일 출발", url: "https://toss.shopping/_m/RlOtTpsq" },
+  { cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "0칼로리 음료", name: "롯데칠성 펩시 제로슈거 라임 245ml×30캔 (업소용)", price: "9,900원", unit: "캔당 330원 · 평점 4.8 · 후기 6,925개 · 내일 도착", url: "https://toss.shopping/_m/XegkpVwk" },
+  { cat: "meat", best: true, store: "toss", storeLabel: "토스 BEST", tag: "고기 특가", name: "동원 통그릴 비엔나 1kg×2봉 (총 2kg)", price: "19,900원", unit: "100g당 995원 · 43% 할인 · 평점 4.8 · 후기 2,079개", url: "https://toss.shopping/_m/RSwNZmV7" },
+  { cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "생수 쟁여템", name: "스파클 생수 무라벨 1L×24병", price: "7,360원", unit: "L당 307원 · 평점 4.8 · 후기 2,622개", url: "https://toss.shopping/_m/Rjs7bFF6" },
+  { cat: "produce", store: "toss", storeLabel: "토스 BEST", tag: "반찬·김", name: "3대째 달인 광천김 4g×40봉", price: "9,900원", unit: "봉당 247원 · 평점 4.8 · 후기 4,814개", url: "https://toss.shopping/_m/bpwO1Zx5" },
+  { cat: "produce", best: true, store: "toss", storeLabel: "토스 추천", tag: "반찬·김치", name: "순 프리미엄 깍두기 2kg", price: "8,834원", unit: "100g당 442원 · 평점 4.6 · 후기 518개 · 내일 출발", url: "https://toss.shopping/_m/RlOtTpsq" },
   { cat: "living", store: "toss", storeLabel: "토스 추천", tag: "겨울 자취템", name: "모던 밍크 극세사 담요 190×230cm", price: "13,700원", unit: "내일 도착 · 평점 4.4", url: "https://toss.shopping/_m/R40XaXsl" },
   { cat: "living", store: "toss", storeLabel: "토스 추천", tag: "자취방 꿀템", name: "LED 3구 무선 터치 램프 5개", price: "7,309원", unit: "개당 1,462원 · 평점 4.2", url: "https://toss.shopping/_m/5mVUXoMc" },
   { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "과자·간식", name: "닥터유 다이제 초코 312g×2개", price: "5,550원", unit: "10g당 89원 · 쿠폰 적용 · 와우 무료배송 · 후기 27,485개", url: "https://link.coupang.com/a/ji3no2FzvE" },
   { cat: "living", best: true, store: "toss", storeLabel: "토스 생활용품", tag: "생필품", name: "블루나 본 물티슈 오리지널 100매×10팩", price: "9,870원", unit: "1매당 10원 · 평점 4.7 · 후기 23,685개 · 내일 도착", url: "https://toss.shopping/_m/pe2SFQra" },
-  { cat: "living", best: true, store: "toss", storeLabel: "토스 BEST", tag: "생필품", name: "올챌린지 천연펄프 화장지 3겹 30m 30롤×2팩 (60롤)", price: "16,900원", unit: "롤당 282원 · 평점 4.7 · 후기 8,232개 · 내일 도착", url: "https://toss.shopping/_m/1pbjO3a4" },
   { cat: "produce", store: "toss", storeLabel: "토스 BEST", tag: "주식·쌀", name: "현대농산 국내산 백미 5kg", price: "16,500원", unit: "kg당 3,300원 · 평점 4.6 · 오늘 출발", url: "https://toss.shopping/_m/hfMfSNVr" },
   { cat: "produce", store: "toss", storeLabel: "토스 BEST", tag: "제철 과일", name: "유프림 부여 대추방울토마토 소과 4kg 1박스", price: "12,900원", unit: "100g당 323원 · 평점 4.4", url: "https://toss.shopping/_m/9sEIDALq" },
   { cat: "living", best: true, store: "toss", storeLabel: "토스 BEST", tag: "가성비 전자기기", name: "사운독스 노이즈 캔슬링 무선 이어폰 Y-07 화이트", price: "19,700원", unit: "평점 4.6 · 후기 6,356개 · 무료배송", url: "https://toss.shopping/_m/nvZtADnu" },
   { cat: "living", store: "toss", storeLabel: "토스 BEST", tag: "주방·자취템", name: "눈누 계란 2단 찜기 DSSM-01Y 민트", price: "8,300원", unit: "평점 4.5 · 후기 1,708개 · 내일 도착", url: "https://toss.shopping/_m/1B1M9Kvz" },
-  { cat: "meat", best: true, store: "toss", storeLabel: "토스 크리에이터 PICK", tag: "고기 특가", name: "셰프초이스 미니 벽돌 삼겹살 구이용 1.5kg", price: "12,900원", unit: "kg당 8,600원 · 평점 4.8 · 내일 도착", url: "https://toss.shopping/_m/RsTShmgD" },
-  { cat: "living", best: true, store: "toss", storeLabel: "토스 인기 급상승", tag: "생필품", name: "리퀴드 고농축 4챔버 캡슐세제 10g×100개입", price: "7,100원", unit: "1개입당 71원 · 평점 4.6 · 내일 도착", url: "https://toss.shopping/_m/ZgL851Qb" },
-  { cat: "snack", store: "toss", storeLabel: "토스 인기 급상승", tag: "간식", name: "야망떡집 옥수수 잔기지떡 30g×32개", price: "9,060원", unit: "10g당 95원 · 개당 283원 · 평점 4.7", url: "https://toss.shopping/_m/70ssOAvp" },
   { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "아침 대용", name: "켈로그 후루트링 시리얼 1.2kg", price: "7,020원", unit: "100g당 585원 · 와우쿠폰 · 평점 5", url: "https://link.coupang.com/a/jiW6g9ytXg" },
-  { cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "제철 과일", name: "제주 감귤 대과 10kg 1박스", price: "7,350원", unit: "kg당 735원 · 평점 4.2", url: "https://toss.shopping/_m/3punWe6y" },
   { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "아침 대용", name: "첵스초코 오곡으로 만든 시리얼 1.2kg", price: "8,580원", unit: "100g당 715원 · 와우할인 · 평점 5", url: "https://link.coupang.com/a/jiTj5gQXsW" },
-  { cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST", tag: "커피", name: "G7 커피 퓨어블랙 라이트 110개입", price: "7,900원", unit: "개당 71.8원 · 평점 4.5", url: "https://toss.shopping/_m/frCRiaEq" },
-  { cat: "living", store: "toss", storeLabel: "토스 BEST", tag: "생필품", name: "닥터방기원 맥주효모 샴푸 1L×2 (+증정)", price: "15,420원", unit: "100ml당 771원 · 평점 4.5", url: "https://toss.shopping/_m/BQXPiUFb" },
-  { cat: "produce", store: "toss", storeLabel: "토스 하루특가", tag: "제철 과일", name: "프로프룻 제주 노지 감귤 최대 15brix 5kg 1박스", price: "7,310원", unit: "kg당 1,462원 · 평점 4.4", url: "https://toss.shopping/_m/bjVIgSll" },
   { cat: "living", store: "coupang", storeLabel: "쿠팡 특가", tag: "자취 요리템", name: "기꼬만 진한 다시 혼쯔유 500ml×3병", price: "8,910원", unit: "100ml당 594원 · 평점 5 · 로켓직구", url: "https://link.coupang.com/a/jiOMzvGTFA" },
   { cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "생수 쟁여템", name: "지리산수 무라벨 생수 2L×18병", price: "8,880원", unit: "L당 247원 · 와우 무료배송 · 평점 5", url: "https://link.coupang.com/a/jiOOIlcm3E" },
-  { cat: "snack", store: "toss", storeLabel: "토스 BEST", tag: "분식", name: "슬림떡볶이 로제맛 230g×4개", price: "6,350원", unit: "개당 1,588원 · 무료배송 · 평점 4.6", url: "https://toss.shopping/_m/Z9oFXeL8" },
   { cat: "meat", best: true, store: "toss", storeLabel: "토스 인기", tag: "고기 특가", name: "셰프초이스 육즙가득 도톰도톰 떡갈비 2kg", price: "21,900원", unit: "100g당 1,095원 · 평점 4.8 · 무료배송", url: "https://toss.shopping/_m/fhlWMcZe" },
-  { cat: "meat", store: "toss", storeLabel: "토스 인기", tag: "고기 특가", name: "허만두 알찬고기 고기잎새만두 1.4kg×2봉", price: "12,750원", unit: "100g당 456원 · 평점 4.5 · 무료배송", url: "https://toss.shopping/_m/nJSQCcPd" },
-  { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "고기 특가", name: "꿀돼지 삼겹살 1kg×5팩 (5kg)", price: "38,900원", unit: "kg당 7,780원 · 평점 4.5 · 내일 도착", url: "https://toss.shopping/_m/z9PhbP1i" },
-  { cat: "meat", store: "toss", storeLabel: "토스 하루특가", tag: "고기 특가", name: "푸드워치 한돈 뒷고기 500g×6팩 (3kg)", price: "23,670원", unit: "kg당 7,890원 · 평점 4.5", url: "https://toss.shopping/_m/P2GJHsqp" },
-  { cat: "meat", store: "toss", storeLabel: "토스 하루특가", tag: "고기 특가", name: "뼈없는 갈비탕의 정석 500g×10팩 (5kg)", price: "27,900원", unit: "kg당 5,580원 · 평점 4.0 · 내일 도착", url: "https://toss.shopping/_m/Vb4wyadt" },
   { cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST", tag: "음료", name: "동아오츠카 나랑드사이다 제로 그린애플 345ml×24캔", price: "10,320원", unit: "캔당 430원 · 평점 4.8 · 무료배송", url: "https://toss.shopping/_m/pvvb8Yht" },
-  { cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "음료·단백질", name: "연세두유 무가당 고칼슘 검은콩 190ml×48팩", price: "17,900원", unit: "팩당 373원 · 평점 4.7 · 내일 도착", url: "https://toss.shopping/_m/no5SRTK8" },
-  { cat: "drink", store: "toss", storeLabel: "토스 하루특가", tag: "생수 쟁여템", name: "순창샘물 무라벨 생수 1L×24병", price: "6,748원", unit: "L당 281원 · 평점 4.6", url: "https://toss.shopping/_m/7HpF7AMA" },
   { cat: "drink", store: "coupang", storeLabel: "쿠팡 특가", tag: "음료", name: "초록매실 스파클링 제로 350ml×20캔", price: "9,980원", unit: "캔당 499원 · 평점 5 · 무료배송", url: "https://link.coupang.com/a/jiMTkCZMD6" },
-  { cat: "produce", store: "toss", storeLabel: "토스 하루특가", tag: "조미료", name: "이장네푸드 전통압착 통참깨 참기름 350ml×4병", price: "18,900원", unit: "병당 4,725원 · 평점 4.7 · 무료배송", url: "https://toss.shopping/_m/dWznO3Bw" },
-  { cat: "produce", store: "toss", storeLabel: "토스 하루특가", tag: "식재료", name: "폰타나 파르마 콰트로치즈 크림 430g×3개", price: "11,080원", unit: "100g당 859원 · 평점 4.8 · 내일 도착", url: "https://toss.shopping/_m/jwf6doIv" },
   { cat: "living", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "생필품", name: "가그린 제로 구강청결제 1.2L×2개", price: "8,990원", unit: "통당 4,495원 · 평점 5 · 무료배송", url: "https://link.coupang.com/a/jiMQTzKNzg" },
-  { cat: "living", store: "toss", storeLabel: "토스 하루특가", tag: "주방용품", name: "이지앤프리 에어클립 프레시 밀폐용기 5종 7P", price: "8,990원", unit: "평점 4.6 · 내일 도착", url: "https://toss.shopping/_m/LAxtKJv" },
   { cat: "living", store: "coupang", storeLabel: "쿠팡 특가", tag: "뷰티·생필품", name: "홀리카홀리카 레스온스킨 에센스 패드 120매입×3통", price: "21,600원", unit: "장당 60원 · 와우 무료배송 · 평점 5", url: "https://link.coupang.com/a/jhO9PIdz7Q" },
   { cat: "produce", store: "coupang", storeLabel: "쿠팡 특가", tag: "면·식재료", name: "데체코 링귀니 파스타면 1kg×3개", price: "13,160원", unit: "100g당 439원 · 무료배송", url: "https://link.coupang.com/a/jhMQcOc3Nc" },
   { cat: "produce", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "라면·식재료", name: "틈새라면 빨계떡 120g×5봉", price: "3,300원", unit: "봉당 660원 · 쿠폰 적용 · 무료배송", url: "https://link.coupang.com/a/jhMUEvfWwe" },
