@@ -261,7 +261,7 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.13 00:47 기준</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.13 09:15 기준</span>
       <span id="countText">총 38개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
@@ -290,6 +290,8 @@
 
 <script>
 const DEALS = [
+  { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "고기 특가", name: "사리원 소불고기 500g×2팩 (총 1kg)", price: "9,900원", unit: "100g당 990원 · 정가 19,800원 50% · 평점 4.4 · 후기 5,050개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/550iSaxq" },
+  { cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "두유·아침대용", name: "연세두유 칼마디 검은콩 190ml×24 + 호두아몬드 190ml×24 (총 48팩)", price: "16,810원", unit: "팩당 350원 · 100ml당 184원 · 57% 할인 · 평점 4.7 · 후기 867개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/N0yIzo64" },
   { cat: "snack", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "밤·간식", name: "산과들에 윤서의달밤 30g×20봉 (총 600g)", price: "11,300원", unit: "봉당 565원 · 100g당 1,883원 · 56% 할인 · 평점 4.7 · 후기 1,912개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/xmOdABIr" },
   { cat: "produce", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "반찬·생선", name: "법성포 영광굴비 20cm 내외 20마리", price: "27,200원", unit: "마리당 1,360원 · 86% 할인 · 평점 4.3 · 후기 5,741개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/JXoe8Uja" },
   { cat: "produce", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "냉동 간식", name: "소소락 시대 순살 돈까스 130g×10개 (총 1.3kg)", price: "14,155원", unit: "한 장 1,415원 · 100g당 1,089원 · 51% 할인 · 평점 4.4 · 후기 1,819개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/VMNBvS29" },
@@ -302,7 +304,6 @@ const DEALS = [
   { cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "제로 탄산", name: "스프라이트 제로 사이다 with TEA 350ml×24캔", price: "11,680원", unit: "캔당 487원 · 100ml당 139원 · 정가 23,000원 49% · 와우쿠폰 1,810원 적용 · 후기 2,241개 · 내일 도착", url: "https://link.coupang.com/a/jqcUHyYsoe" },
   { cat: "snack", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "초콜릿", name: "밀카 알프스밀크 90g×15개 (총 1,350g)", price: "36,620원", unit: "개당 2,441원 · 10g당 271원 · 정가 72,000원 49% · 후기 4,529개 · 내일 새벽 도착", url: "https://link.coupang.com/a/jpRx3JAfUi" },
   { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "욕실 세정", name: "자동 변기세정제 맥스 320g×4개", price: "5,490원", unit: "개당 1,373원 · 100g당 429원 · 정가 14,900원 63% · 평점 4.6 · 후기 11,595개 · 무료배송 · 내일 도착", url: "https://toss.shopping/_m/LJ0zz4TB" },
-  { cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "이온음료", name: "토레타 무라벨 이온음료 340ml×20병", price: "12,460원", unit: "병당 623원 · 100ml당 183원 · 정가 18,400원 32% 와우할인 · 후기 29,758개 · 내일 새벽 도착", url: "https://link.coupang.com/a/jpAo2N8EYC" },
   { cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "제로 탄산", name: "환타 제로 오렌지 탄산음료 350ml×24캔", price: "11,890원", unit: "캔당 495원 · 100ml당 142원 · 정가 23,500원 49% · 후기 5,683개 · 내일 새벽 도착", url: "https://link.coupang.com/a/jpwdrZFdDW" },
   { cat: "living", store: "coupang", storeLabel: "쿠팡 특가", tag: "립케어", name: "에뛰드 오버나이트 립 마스크 1개입", price: "7,380원", unit: "정가 11,000원 33% · 무료배송", url: "https://link.coupang.com/a/joPrbUQqcu" },
   { cat: "snack", store: "coupang", storeLabel: "쿠팡 특가", tag: "라면 쟁여템", name: "팔도 비빔면 15개", price: "9,000원", unit: "개당 600원 · 정가 13,500원 33% · 무료배송", url: "https://link.coupang.com/a/jocCZkvf7k" },
