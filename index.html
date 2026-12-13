@@ -261,8 +261,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.13 16:50 기준</span>
-      <span id="countText">총 42개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.14 09:15 기준</span>
+      <span id="countText">총 38개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -290,20 +290,15 @@
 
 <script>
 const DEALS = [
+  { cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "레몬에이드", name: "미닛메이드 레몬에이드 탄산음료 355ml×24캔", price: "10,670원", unit: "캔당 445원 · 100ml당 125원 · 정가 16,400원 34% 와우할인 · 후기 12,906개 · 무료배송·무료반품 · 내일(화) 도착 · 소비기한 2027-09-01 이후", url: "https://link.coupang.com/a/jsHCK10iaW" },
+  { cat: "produce", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "참기름·들기름", name: "고궁 통참깨 참기름 350ml×2병", price: "10,600원", unit: "병당 5,300원 · 64% 할인 · 평점 4.5 · 후기 1,841개 · 30일 내 최저가 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/V00CltAr" },
+  { cat: "meat", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "고기 특가", name: "고기중독 칼집 통갈매기살 500g×2팩 (총 1kg)", price: "12,960원", unit: "100g당 1,296원 · 69% 할인 · 평점 4.1 · 후기 5,704개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/bBeA384k" },
+  { cat: "meat", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "고기 특가", name: "수입산 냉동 대패삼겹살 2kg (1팩)", price: "15,800원", unit: "100g당 790원 · 정가 43,900원 64% 할인 · 평점 4.5 · 후기 3,063개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/VjVUGv2a" },
   { cat: "living", store: "coupang", storeLabel: "쿠팡 특가", tag: "겨울 소형가전", name: "카프 PTC 공기순환난방 미니 온풍기 KF-FH01 (화이트)", price: "10,400원", unit: "정가 19,400원 46% 할인 · 무료배송", url: "https://link.coupang.com/a/jrAGOhmtgW" },
   { cat: "drink", store: "coupang", storeLabel: "쿠팡 특가", tag: "탄산·차", name: "티즐 스파클링 레몬말차 350ml×20캔", price: "9,060원", unit: "캔당 453원 · 100ml당 129원 · 정가 10,790원 16% 할인 · 무료배송 · 내일 새벽 도착", url: "https://link.coupang.com/a/jrAEAQSUOy" },
   { cat: "snack", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "쿠키·간식", name: "오레오 민트초코 샌드위치 쿠키 80g×6봉 (총 480g)", price: "5,810원", unit: "봉당 968원 · 10g당 121원 · 정가 7,260원 19% 와우쿠폰가 · 평점 5 · 후기 1,669개 · 무료배송 · 내일 새벽 도착", url: "https://link.coupang.com/a/jrwvf92N4u" },
   { cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "이온음료", name: "파워에이드 제로 600ml×20병", price: "14,990원", unit: "병당 749원 · 100ml당 125원 · 정가 29,400원 49% · 로켓배송 · 내일 도착", url: "https://link.coupang.com/a/jrfhDuikjk" },
   { cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "국물·탕", name: "교동 사골곰탕 500g×18봉 (총 9kg)", price: "13,000원", unit: "봉당 722원 · 100g당 144원 · 정가 54,000원 76% · 평점 4.6 · 후기 3,804개 · 무료배송 · 내일 도착", url: "https://toss.shopping/_m/LbRcCF1e" },
-  { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "고기 특가", name: "사리원 소불고기 500g×2팩 (총 1kg)", price: "9,900원", unit: "100g당 990원 · 정가 19,800원 50% · 평점 4.4 · 후기 5,050개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/550iSaxq" },
-  { cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "두유·아침대용", name: "연세두유 칼마디 검은콩 190ml×24 + 호두아몬드 190ml×24 (총 48팩)", price: "16,810원", unit: "팩당 350원 · 100ml당 184원 · 57% 할인 · 평점 4.7 · 후기 867개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/N0yIzo64" },
-  { cat: "snack", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "밤·간식", name: "산과들에 윤서의달밤 30g×20봉 (총 600g)", price: "11,300원", unit: "봉당 565원 · 100g당 1,883원 · 56% 할인 · 평점 4.7 · 후기 1,912개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/xmOdABIr" },
-  { cat: "produce", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "반찬·생선", name: "법성포 영광굴비 20cm 내외 20마리", price: "27,200원", unit: "마리당 1,360원 · 86% 할인 · 평점 4.3 · 후기 5,741개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/JXoe8Uja" },
-  { cat: "produce", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "냉동 간식", name: "소소락 시대 순살 돈까스 130g×10개 (총 1.3kg)", price: "14,155원", unit: "한 장 1,415원 · 100g당 1,089원 · 51% 할인 · 평점 4.4 · 후기 1,819개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/VMNBvS29" },
-  { cat: "produce", store: "toss", storeLabel: "토스 선착순특가", tag: "냉동 반찬", name: "셰프초이스 동그랑땡 2kg", price: "15,900원", unit: "100g당 795원 · 38% 할인 · 평점 4.7 · 후기 993개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/RX7zEfpq" },
-  { cat: "drink", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "커피", name: "할리스 바닐라 딜라이트 로우슈거 450ml×24캔", price: "27,400원", unit: "캔당 1,142원 · 100ml당 254원 · 64% 할인 · 평점 4.8 · 후기 2,627개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/JLZuwyz1" },
-  { cat: "living", best: true, store: "toss", storeLabel: "토스 선착순특가", tag: "생필품", name: "숨 프리미엄 물티슈 캡형 100매×10팩", price: "8,000원", unit: "팩당 800원 · 1매 8원 · 26% 할인 · 평점 4.7 · 후기 706개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/XiTryzjz" },
-  { cat: "living", store: "toss", storeLabel: "토스 선착순특가", tag: "건강", name: "익스트림 듀얼 아르기닌 플러스 120정", price: "9,900원", unit: "한 정 82.5원 · 67% 할인 · 역대 최저가 · 평점 4.8 · 후기 2,468개 · 무료배송 · 내일 도착 · 오늘 24:00 마감", url: "https://toss.shopping/_m/zb6lteB1" },
   { cat: "snack", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "초콜릿 과자", name: "쵸코하임 284g×6개 (총 1,704g)", price: "19,270원", unit: "개당 3,212원 · 10g당 113원 · 정가 33,900원 43% · 쿠폰 적용가 · 후기 53,582개 · 내일 새벽 도착", url: "https://link.coupang.com/a/jqhkYnrIES" },
   { cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "제로 탄산", name: "스프라이트 제로 사이다 with TEA 350ml×24캔", price: "11,680원", unit: "캔당 487원 · 100ml당 139원 · 정가 23,000원 49% · 와우쿠폰 1,810원 적용 · 후기 2,241개 · 내일 도착", url: "https://link.coupang.com/a/jqcUHyYsoe" },
   { cat: "snack", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "초콜릿", name: "밀카 알프스밀크 90g×15개 (총 1,350g)", price: "36,620원", unit: "개당 2,441원 · 10g당 271원 · 정가 72,000원 49% · 후기 4,529개 · 내일 새벽 도착", url: "https://link.coupang.com/a/jpRx3JAfUi" },
