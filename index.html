@@ -261,8 +261,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.19 01:00 기준</span>
-      <span id="countText">총 35개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.19 09:20 기준</span>
+      <span id="countText">총 36개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -291,6 +291,9 @@
 
 <script>
 const DEALS = [
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 BEST", tag: "닭갈비·양념육", name: "봄내푸드 춘천닭갈비 500g × 2개 (총 1kg)", price: "9,800원", unit: "100g당 980원 · 55% 할인 · 496원 인하 · 평점 4.6 · 후기 3,023개 · 내일 도착 · BEST", url: "https://toss.shopping/_m/h3hZamka" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "계란·필수템", name: "알참참 1+ 등급란 특란 20구 × 3판 (총 60구)", price: "16,900원", unit: "한 알 282원 · 51% 할인 · 4,000원 인하 · 역대 최저가 · 평점 4.4 · 후기 1,109개 · BEST", url: "https://toss.shopping/_m/hmO0uxzg" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "도시락김·반찬", name: "삼육김 들기름으로 구운 광천김 도시락김 4g × 32봉", price: "9,000원", unit: "봉당 281원 · 43% 할인 · 2,900원 인하 · 역대 최저가 · 평점 4.8 · 후기 32,882개 · BEST", url: "https://toss.shopping/_m/zPXTkGmp" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "제철 과일", name: "한입과득 청송 부사사과 가정용 5kg × 1박스", price: "12,500원", unit: "kg당 2,500원 · 100g당 250원 · 78% 할인 · 15,300원 인하 · 평점 4.1 · 후기 1,134개 · BEST", url: "https://toss.shopping/_m/ByOVSZYm" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "삼겹살·구이", name: "고기중독 통삼겹살 2kg × 1개", price: "18,500원", unit: "100g당 925원 · 62% 할인 · 평점 4.4 · 후기 4,276개 · 내일 도착 · 늦으면 보상 · 12.20 00:00 마감", url: "https://toss.shopping/_m/5W3cGS1u" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "설렁탕·국물", name: "오프라이스 한촌 사골 양지고기 설렁탕 500g×5개 (총 2.5kg)", price: "14,900원", unit: "100g당 596원 · 개당 2,980원 · 40% 할인 · 3,090원 인하 · 평점 4.6 · 후기 6,998개 · 베스트판매자 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/j081ay4u" },
@@ -298,8 +301,6 @@ const DEALS = [
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "떡국떡·겨울", name: "소소락 우리쌀 일반미 쌀떡국떡 1kg×3개 (총 3kg)", price: "9,900원", unit: "100g당 330원 · kg당 3,300원 · 52% 할인 · 640원 인하 · 평점 4.5 · 후기 6,406개 · 베스트판매자 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/LtXZoVN8" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "주방·라면용기", name: "맥스 앤 맥스 전자레인지 라면 용기 1L 2개 + 뚜껑 (아이보리·올리브그린)", price: "5,900원", unit: "개당 2,950원 · 68% 할인 · 2,000원 인하 · 평점 4.5 · 후기 12,357개 · 베스트판매자 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/z4xC6ORn" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "된장찌개·간편식", name: "맛생각 시골 전통 된장찌개 600g×5개 (총 3kg)", price: "16,000원", unit: "100g당 533원 · 개당 3,200원 · 54% 할인 · 500원 인하 · 평점 4.7 · 후기 9,477개 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/LOJp5rNn" },
-{ cat: "meat", best: true, store: "coupang", storeLabel: "쿠팡 골드박스", tag: "베이컨·아침", name: "곰곰 온가족 베이컨 (냉동) 1kg × 1개", price: "9,660원", unit: "100g당 966원 · 지난 특가 13,690원 대비 29%↓ · 일반회원가 기준(와우회원 8,260원) · 평점 5.0 · 후기 5,558개 · 로켓프레시", url: "https://link.coupang.com/a/jAjftpCqv6" },
-{ cat: "produce", best: true, store: "coupang", storeLabel: "쿠팡 골드박스", tag: "묵은지·김치", name: "곰곰 묵은지 900g × 1개", price: "7,590원", unit: "100g당 843원 · 정가 11,990원 37% 할인 · 일반회원가 기준(와우회원 6,790원) · 평점 4.5 · 후기 9,999+", url: "https://link.coupang.com/a/jAjhleq8Vo" },
 { cat: "meat", best: true, store: "coupang", storeLabel: "쿠팡 골드박스", tag: "삼겹살·구이", name: "대패킹 진짜 정삼겹 옛날냉삼 (냉동) 2kg × 1개", price: "21,600원", unit: "100g당 1,080원 · kg당 10,800원 · 정가 31,870원 32% 할인 · 일반회원가 기준(와우회원 19,600원) · 평점 4.5 · 후기 9,999+ · 로켓프레시", url: "https://link.coupang.com/a/jz1yQmoF9U" },
 { cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST", tag: "캔커피", name: "바리스타룰스 원데이 무라벨 저당라떼 350ml×20개", price: "16,300원", unit: "개당 815원 · 100ml당 233원 · 67% 할인 · 30일 내 최저가 · 후기 5,741개 · BEST", url: "https://toss.shopping/_m/5yp1vxup" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "밑반찬", name: "맛꾼 메추리알 장조림 1kg×2개 (총 2kg)", price: "12,500원", unit: "100g당 625원 · 37% 할인 · 후기 16,847개 · BEST", url: "https://toss.shopping/_m/1RFaFWwz" },
