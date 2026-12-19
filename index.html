@@ -261,8 +261,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.19 17:57 기준</span>
-      <span id="countText">총 55개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.19 18:51 기준</span>
+      <span id="countText">총 61개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -291,6 +291,12 @@
 
 <script>
 const DEALS = [
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "오리고기·구이", name: "국내산 무항생제 유황 생오리 오리로스 1kg × 1팩", price: "15,900원", unit: "100g당 1,590원 · 48% 할인 · 정가 30,900원 · 평점 4.5 · 후기 175개 · 무료배송 · 12월 23일 도착 예정 · 12.20 00:00 마감", url: "https://toss.shopping/_m/RrIP22CA" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "해장국·국물", name: "교동 황태해장국 500g × 3팩 (총 1.5kg)", price: "9,000원", unit: "팩당 3,000원 · 100g당 600원 · 45% 할인 · 정가 16,500원 · 30일 내 최저가 · 평점 4.5 · 후기 474개 · 무료배송 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/3Jf2U46j" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "욕실히터·겨울", name: "코코에르 저소음 욕실 히터 (화이트, HFP-2421) 1개", price: "31,900원", unit: "57% 할인 · 정가 75,000원 · 30일 내 최저가 · 평점 4.4 · 후기 102개 · 무료배송 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/FrWPScat" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "면도기·면도날", name: "위니즈 질레트 호환용 스윙면도기 + 면도날 36개입 1세트", price: "17,900원", unit: "날당 497원 · 63% 할인 · 정가 49,700원 · 최저가 근접 · 평점 4.3 · 후기 192개 · 무료배송 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/BAAvhHR2" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "탄산수·무라벨", name: "일화 초정탄산수 플레인 1.5L × 12병 (총 18L)", price: "10,090원", unit: "1병 841원 · 100ml당 56원 · 36% 할인 · 정가 15,900원 · 30일 내 최저가 · 평점 4.8 · 후기 97개 · 무료배송 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/pSGavoqk" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "닭갈비·양념육", name: "우리집 닭갈비 750g × 2팩 (총 1.5kg)", price: "13,900원", unit: "100g당 927원 · 61% 할인 · 정가 35,900원 · 평점 4.8 · 후기 32개 · 무료배송 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/vGC0PBSw" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "쪽갈비·양념육", name: "사과빨 양념 쪽갈비 600g × 3팩 (총 1.8kg)", price: "27,600원", unit: "100g당 1,533원 · 65% 할인 · 정가 79,800원 · 평점 4.5 · 후기 240개 · 무료배송 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/tOMSZhzB" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "뒷고기·구이", name: "한돈 1+등급 김해 뒷고기모듬 (찌개용·구이용) 500g × 1개", price: "6,900원", unit: "100g당 1,380원 · 44% 할인 · 정가 12,500원 · 평점 4.7 · 후기 73개 · 무료배송 · 12월 22일 도착 예정 · 12.20 00:00 마감", url: "https://toss.shopping/_m/Dnmz5Vbk" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "한우·구이", name: "1++ 한우 특수부위 모둠구이 (설깃 200g + 업진안살 200g + 보섭살 200g) 600g", price: "37,900원", unit: "100g당 6,317원 · 76% 할인 · 정가 159,000원 · 평점 4.5 · 후기 22개 · 무료배송 · 12월 22일 도착 예정 · 12.20 00:00 마감", url: "https://toss.shopping/_m/3ZbyPRR8" },
