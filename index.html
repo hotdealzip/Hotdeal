@@ -261,8 +261,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.19 09:51 기준</span>
-      <span id="countText">총 38개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.19 10:55 기준</span>
+      <span id="countText">총 41개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -291,13 +291,16 @@
 
 <script>
 const DEALS = [
+{ cat: "living", best: true, store: "coupang", storeLabel: "쿠팡 골드박스", tag: "전기요·겨울", name: "HanilMedical 탄소열선 고급전기요 비숑 HL-203D(22) · 그레이 · L(135×180cm)", price: "26,900원", unit: "정가 78,800원 66% 할인 · 골드박스 역대 최저가 · 일반회원가 기준(와우회원 22,860원) · 평점 4.5 · 후기 6,537개", url: "https://link.coupang.com/a/jA8qMsNUDA" },
+{ cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 골드박스", tag: "배음료·과즙", name: "해태htb 갈아만든배 340ml × 24캔", price: "13,900원", unit: "캔당 579원 · 100ml당 170원 · 골드박스 역대 최저가 · 일반회원가 기준(와우회원 11,810원) · 평점 5.0 · 후기 9,999+개", url: "https://link.coupang.com/a/jA8HRY5u7U" },
+{ cat: "living", best: true, store: "coupang", storeLabel: "쿠팡 골드박스", tag: "종이컵·주방", name: "늘푸른 무인쇄 종이컵 380ml · 300개입 × 1개", price: "16,800원", unit: "개당 56원 · 정가 22,900원 27% 할인 · 골드박스 역대 최저가 · 일반회원가 기준(와우회원 14,190원) · 평점 5.0 · 후기 1,331개", url: "https://link.coupang.com/a/jA8vW2XWeW" },
 { cat: "living", best: true, store: "coupang", storeLabel: "쿠팡 골드박스", tag: "주방가전·베이킹", name: "필립스 핸드믹서 3000 시리즈 + 반죽기 + 휘핑기 (HR3705/00)", price: "39,470원", unit: "정가 68,400원 42% 할인 · 골드박스 최저가 · 일반회원가 기준(와우회원 31,970원) · 평점 5.0 · 후기 2,041개", url: "https://link.coupang.com/a/jA4moHBHem" },
 { cat: "living", best: true, store: "coupang", storeLabel: "쿠팡 골드박스", tag: "프라이팬·주방", name: "키친웰 셰프요리 다이아몬드 프라이팬 32cm × 1개", price: "17,900원", unit: "정가 23,400원 24% 할인 · 골드박스 최저가 · 일반회원가 기준(와우회원 15,900원) · 평점 5.0 · 후기 3,159개", url: "https://link.coupang.com/a/jA4jYcgp08" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 BEST", tag: "닭갈비·양념육", name: "봄내푸드 춘천닭갈비 500g × 2개 (총 1kg)", price: "9,800원", unit: "100g당 980원 · 55% 할인 · 496원 인하 · 평점 4.6 · 후기 3,023개 · 내일 도착 · BEST", url: "https://toss.shopping/_m/h3hZamka" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "계란·필수템", name: "알참참 1+ 등급란 특란 20구 × 3판 (총 60구)", price: "16,900원", unit: "한 알 282원 · 51% 할인 · 4,000원 인하 · 역대 최저가 · 평점 4.4 · 후기 1,109개 · BEST", url: "https://toss.shopping/_m/hmO0uxzg" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "도시락김·반찬", name: "삼육김 들기름으로 구운 광천김 도시락김 4g × 32봉", price: "9,000원", unit: "봉당 281원 · 43% 할인 · 2,900원 인하 · 역대 최저가 · 평점 4.8 · 후기 32,882개 · BEST", url: "https://toss.shopping/_m/zPXTkGmp" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "제철 과일", name: "한입과득 청송 부사사과 가정용 5kg × 1박스", price: "12,500원", unit: "kg당 2,500원 · 100g당 250원 · 78% 할인 · 15,300원 인하 · 평점 4.1 · 후기 1,134개 · BEST", url: "https://toss.shopping/_m/ByOVSZYm" },
-{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "삼겹살·구이", name: "고기중독 통삼겹살 2kg × 1개", price: "18,500원", unit: "100g당 925원 · 62% 할인 · 평점 4.4 · 후기 4,276개 · 내일 도착 · 늦으면 보상 · 12.20 00:00 마감", url: "https://toss.shopping/_m/5W3cGS1u" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "삼겹살·구이", name: "고기중독 통삼겹살 2kg × 1개", price: "16,900원", unit: "100g당 845원 · 66% 할인 · 1,600원 인하 · 평점 4.4 · 후기 4,281개 · 내일 도착 · 늦으면 보상 · 12.20 00:00 마감", url: "https://toss.shopping/_m/5W3cGS1u" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "설렁탕·국물", name: "오프라이스 한촌 사골 양지고기 설렁탕 500g×5개 (총 2.5kg)", price: "14,900원", unit: "100g당 596원 · 개당 2,980원 · 40% 할인 · 3,090원 인하 · 평점 4.6 · 후기 6,998개 · 베스트판매자 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/j081ay4u" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "키친타월·생필품", name: "베라 무해력 4ZERO 뽑아쓰는 키친타월 3겹 100매×9팩", price: "7,363원", unit: "장당 8.2원 · 63% 할인 · 837원 인하 · 평점 4.7 · 후기 1,626개 · 베스트판매자 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/bdYcoCKC" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "떡국떡·겨울", name: "소소락 우리쌀 일반미 쌀떡국떡 1kg×3개 (총 3kg)", price: "9,900원", unit: "100g당 330원 · kg당 3,300원 · 52% 할인 · 640원 인하 · 평점 4.5 · 후기 6,406개 · 베스트판매자 · 내일 도착 · 12.20 00:00 마감", url: "https://toss.shopping/_m/LtXZoVN8" },
