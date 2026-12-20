@@ -261,8 +261,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.20 10:03 기준</span>
-      <span id="countText">총 57개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.20 11:03 기준</span>
+      <span id="countText">총 68개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -291,6 +291,17 @@
 
 <script>
 const DEALS = [
+{ cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "우유·아침", name: "연세우유 전용목장 흰우유 900ml × 2팩 (총 1.8L)", price: "2,220원", unit: "100ml당 123원 · 팩당 1,110원 · 로켓프레시 가격할인쿠폰 3,340원 적용가(쿠폰 전 5,560원) · 일반회원가 기준 · 후기 48,219개 · 로켓프레시 15,000원 이상 무료배송", url: "https://link.coupang.com/a/jCNucovzzw" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "파프리카·채소", name: "못난이 파프리카 혼합, 국내산, 1kg × 1박스", price: "6,880원", unit: "kg당 6,880원 · 100g당 688원 · 70% 할인 · 평점 4.3 · 후기 708개 · 무료배송 · 내일 출발 · 12.21 00:00 마감", url: "https://toss.shopping/_m/BjV2us9p" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "버섯들깨탕·간편식", name: "교동 버섯들깨탕 500g × 3팩", price: "9,300원", unit: "팩당 3,100원 · 100g당 620원 · 43% 할인 · 최저가 근접 · 평점 4.5 · 후기 989개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/3FYflsQi" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "커리·간편식", name: "티아시아 커리 6종 세트 (비프 마살라·치킨 마크니·스파이시 비프 마살라·게살 푸팟퐁·비프 키마·스파이시 치킨 빈달루) 각 170g", price: "11,580원", unit: "한 팩당 1,930원 · 100g당 1,135원 · 60% 할인 · 평점 4.7 · 후기 543개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/Zs5ITtlA" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "동지팥죽·간편식", name: "본죽 동지팥죽 330g × 3개", price: "10,800원", unit: "개당 3,600원 · 100g당 1,091원 · 35% 할인 · 30일 내 최저가 · 평점 4.5 · 후기 58개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/TbfyaZC2" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "귀리우유·아침", name: "풀무원 하루귀리 무라벨 500ml × 40병 (총 20L)", price: "21,980원", unit: "한 병당 550원 · 100ml당 110원 · 63% 할인 · 30일 내 최저가 · 평점 4.8 · 후기 38개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/xjP7ZqCc" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "탄산음료", name: "맥콜 250ml × 30캔", price: "12,060원", unit: "캔당 402원 · 100ml당 161원 · 24% 할인 · 30일 내 최저가 · 평점 4.8 · 후기 830개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/RYHCY0mv" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "저압냄비·주방", name: "스위칠랜드아미 IH 저압냄비 7L (아이보리, 28cm)", price: "22,200원", unit: "78% 할인 · 최저가 근접 · 평점 4.5 · 후기 110개 · 무료배송 · 내일 출발 · 12.21 00:00 마감", url: "https://toss.shopping/_m/Fwt5WLn1" },
+{ cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "쿠키·간식", name: "오즈랜드 말차쿠키 화이트초코칩 콕콕 (말차맛) 12g × 30개입", price: "9,260원", unit: "개당 309원 · 100g당 2,572원 · 51% 할인 · 최저가 근접 · 평점 4.5 · 후기 655개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/nUBTXOPd" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "샤워타월·욕실", name: "디어커스 안녕한지 샤워타월 2개", price: "8,900원", unit: "개당 4,450원 · 65% 할인 · 30일 내 최저가 · 평점 4.6 · 후기 577개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/DzfG5yFh" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "맛김치·반찬", name: "시원김치 썰은 맛김치 (절단) 5kg", price: "9,500원", unit: "100g당 190원 · 45% 할인 · 평점 4.5 · 후기 167개 · 무료배송 · 내일 출발 · 12.21 00:00 마감", url: "https://toss.shopping/_m/PwkAjsRs" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "뒷고기·수육", name: "한돈 1+등급 뒷고기, 요리용 500g × 2팩 (총 1kg)", price: "10,900원", unit: "100g당 1,090원 · kg당 10,900원 · 58% 할인 · 정가 26,000원 · 평점 4.4 · 후기 2,934개 · 베스트판매자 · 무료배송 · 내일 출발 · 12.21 00:00 마감", url: "https://toss.shopping/_m/PRzeYV1e" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "닭다리살·구이", name: "마니커 닭다리 북채, 국내산, 냉장 1kg × 2개 (총 2kg)", price: "21,760원", unit: "100g당 1,088원 · kg당 10,880원 · 39% 할인 · 평점 4.6 · 후기 120개 · 무료배송 · 내일 출발 · 12.21 00:00 마감", url: "https://toss.shopping/_m/JyEt3y4o" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "닭갈비·양념육", name: "셰프초이스 한판 닭갈비 1.5kg × 1개", price: "14,500원", unit: "100g당 967원 · kg당 9,670원 · 30% 할인 · 평점 4.5 · 후기 511개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/RBCOUEv1" },
