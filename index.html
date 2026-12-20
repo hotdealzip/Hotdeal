@@ -261,8 +261,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.20 09:02 기준</span>
-      <span id="countText">총 43개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.20 10:03 기준</span>
+      <span id="countText">총 57개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -291,6 +291,20 @@
 
 <script>
 const DEALS = [
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "뒷고기·수육", name: "한돈 1+등급 뒷고기, 요리용 500g × 2팩 (총 1kg)", price: "10,900원", unit: "100g당 1,090원 · kg당 10,900원 · 58% 할인 · 정가 26,000원 · 평점 4.4 · 후기 2,934개 · 베스트판매자 · 무료배송 · 내일 출발 · 12.21 00:00 마감", url: "https://toss.shopping/_m/PRzeYV1e" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "닭다리살·구이", name: "마니커 닭다리 북채, 국내산, 냉장 1kg × 2개 (총 2kg)", price: "21,760원", unit: "100g당 1,088원 · kg당 10,880원 · 39% 할인 · 평점 4.6 · 후기 120개 · 무료배송 · 내일 출발 · 12.21 00:00 마감", url: "https://toss.shopping/_m/JyEt3y4o" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "닭갈비·양념육", name: "셰프초이스 한판 닭갈비 1.5kg × 1개", price: "14,500원", unit: "100g당 967원 · kg당 9,670원 · 30% 할인 · 평점 4.5 · 후기 511개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/RBCOUEv1" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST 1위", tag: "멸균우유·아침", name: "믈레코비타 아이러브밀크 3.5% 우유 1L × 12개 (총 12L)", price: "15,696원", unit: "1L당 1,308원 · 57% 할인 · 평점 4.8 · 후기 4,734개 · 베스트판매자 · 무료배송 · 내일 출발", url: "https://toss.shopping/_m/jv9EwRCB" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST 4위", tag: "캔커피·아메리카노", name: "할리스 블랙아리아 아메리카노 550ml × 24캔", price: "21,700원", unit: "캔당 904원 · 100ml당 164원 · 71% 할인 · 30일 내 최저가 · 평점 4.8 · 후기 1,696개 · 베스트판매자 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/RNh5iHOB" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "브로콜리·채소", name: "프로프룻 제주 햇 브로콜리 특품 2kg × 1박스", price: "9,200원", unit: "kg당 4,600원 · 100g당 460원 · 79% 할인 · 30일 내 최저가 · 평점 4.4 · 후기 395개 · 무료배송 · 12.21 00:00 마감", url: "https://toss.shopping/_m/RTEs7Gi5" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "고기불판·주방", name: "사각 고기불판, 가스레인지용 31cm × 1개", price: "17,010원", unit: "57% 할인 · 30일 내 최저가 · 평점 4.5 · 후기 57개 · 무료배송 · 12.21 00:00 마감", url: "https://toss.shopping/_m/lxsVFzla" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "라떼·커피스틱", name: "루카스나인 시그니처 더블샷라떼 제로슈거 13.5g × 30개", price: "9,900원", unit: "한 잔 330원 · 31% 할인 · 30일 내 최저가 · 평점 4.7 · 후기 143개 · 베스트판매자 · 무료배송 · 12.21 00:00 마감", url: "https://toss.shopping/_m/xtoVTcMB" },
+{ cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "군고구마·간식", name: "트루나 군고구마빠 50g × 10팩", price: "11,490원", unit: "개당 1,149원 · 100g당 2,298원 · 42% 할인 · 평점 4.7 · 후기 4,279개 · 베스트판매자 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/fhvUu7Nm" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "김치통·주방", name: "이지앤프리 담은 김치통, 블랙, 3.2L × 2통", price: "6,900원", unit: "통당 3,450원 · 56% 할인 · 30일 내 최저가 · 평점 4.5 · 후기 5,088개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/h63MnGNc" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "바디워시·보디케어", name: "메르헨트 퍼퓸 대용량 바디워시, 호텔 딥 우드, 1L × 2개", price: "9,500원", unit: "1L당 4,750원 · 68% 할인 · 30일 내 최저가 · 평점 4.6 · 후기 2,470개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/9dN4Tuhz" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "칫솔·생필품", name: "센토 프라임 초미세 딥클린 점보 칫솔 12개입 × 2개 (총 24개)", price: "13,900원", unit: "개당 579원 · 72% 할인 · 30일 내 최저가 · 평점 4.6 · 후기 1,131개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/TpAm0Yxl" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "냉동 블루베리·과일", name: "푸드앳홈 냉동 블루베리 실속형 1kg × 2팩 (총 2kg)", price: "13,990원", unit: "100g당 700원 · 47% 할인 · 평점 4.2 · 후기 4,343개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/h8yLzQB6" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST 15위", tag: "생수·무라벨", name: "에브리워터 무라벨 500ml × 40개 (총 20L)", price: "6,870원", unit: "병당 172원 · L당 344원 · 100ml당 34원 · 65% 할인 · 평점 4.8 · 후기 79,104개 · 베스트판매자", url: "https://toss.shopping/_m/rDTssrp1" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "흑돼지·구이", name: "해담별 제주 흑돼지 왕구이 1.2kg × 2개 (총 2.4kg)", price: "15,900원", unit: "100g당 663원 · kg당 6,625원 · 38% 할인 · 정가 25,900원 · 평점 4.2 · 후기 5,116개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/x2ZtdMGA" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "돼지갈비찜·양념육", name: "고기중독 매운 돼지갈비찜 800g × 2개 (총 1.6kg)", price: "15,500원", unit: "100g당 969원 · 67% 할인 · 평점 4.2 · 후기 4,399개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/dqCxtQI1" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "삼겹살·구이", name: "더맛 통삼겹살 2kg × 1개", price: "20,400원", unit: "100g당 1,020원 · kg당 10,200원 · 37% 할인 · 30일 내 최저가 · 평점 4.5 · 후기 260개 · 무료배송 · 내일 도착 · 12.21 00:00 마감", url: "https://toss.shopping/_m/9g7w6KI6" },
