@@ -271,8 +271,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.21 18:55 기준</span>
-      <span id="countText">총 64개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.21 20:00 기준</span>
+      <span id="countText">총 72개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -302,6 +302,14 @@
 
 <script>
 const DEALS = [
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "열무김치·반찬", name: "맛장군 열무김치 2kg × 1팩", price: "7,900원", unit: "100g당 395원 · kg당 3,950원 · 정가 35,900원 77% 할인 · 평점 4.7 · 후기 14,495개 · 최저가 근접 · 내일 출발 · 오늘 BEST 40위 · 12.22 00:00 마감", url: "https://toss.shopping/_m/hLruQh3f" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "사과·과일", name: "경북 부사사과 가정용 30-40과 5kg × 1박스", price: "10,500원", unit: "kg당 2,100원 · 100g당 210원 · 정가 17,900원 41% 할인 · 평점 4.7 · 후기 86개 · 내일 출발 · 오늘 BEST 33위 · 12.22 00:00 마감", url: "https://toss.shopping/_m/RIYyh445" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "계란·필수템", name: "안심 특란 30구 × 3개 (총 90구)", price: "24,200원", unit: "한 알 269원 · 정가 36,500원 33% 할인 · 평점 4.7 · 후기 70개 · 내일 출발 · 12.22 00:00 마감", url: "https://toss.shopping/_m/VQX5jfzu" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "동그랑땡·간편식", name: "셰프초이스 동그랑땡 750g × 1개", price: "9,900원", unit: "100g당 1,320원 · 정가 14,900원 33% 할인 · 평점 4.8 · 후기 1,991개 · 내일 도착 · 12.22 00:00 마감", url: "https://toss.shopping/_m/vg9BRQjl" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "치킨·간식", name: "BHC 뿌링치킨 브리또 120g × 5개", price: "14,900원", unit: "개당 2,980원 · 100g당 2,483원 · 정가 22,500원 33% 할인 · 평점 4.8 · 후기 102개 · 내일 도착 · 12.22 00:00 마감", url: "https://toss.shopping/_m/xGnPiLjb" },
+{ cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "버터·요리", name: "파오리 포션 버터 가염 125g + 무염 125g (총 250g)", price: "10,980원", unit: "100g당 4,392원 · 정가 20,600원 46% 할인 · 평점 4.7 · 후기 181개 · 내일 도착 · 12.22 00:00 마감", url: "https://toss.shopping/_m/FQNIaek6" },
+{ cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "견과·간식", name: "하루견과 The오리지널 20g × 20봉", price: "12,300원", unit: "봉당 615원 · 정가 20,000원 38% 할인 · 평점 4.7 · 후기 9,075개 · 내일 도착 · 12.22 00:00 마감", url: "https://toss.shopping/_m/xaE8RGOx" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "샴푸바·생필품", name: "동구밭 샴푸 앤 트리트먼트바 세트 (로즈마리 100g×2 + 네롤리 100g×2 · 총 400g)", price: "13,900원", unit: "개당 3,475원 · 정가 58,000원 76% 할인 · 평점 4.7 · 후기 2,679개 · 내일 도착 · 오늘 BEST 10위 · 샴푸바 1위 · 12.22 00:00 마감", url: "https://toss.shopping/_m/XLQi6rky" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "파스타소스·식재료", name: "폰타나 파스타소스 3종 세트 (아라비아따 600g + 봉골레 430g + 투움바 430g · 총 1,460g)", price: "15,300원", unit: "100g당 1,048원 · 정가 35,420원 56% 할인 · 평점 4.8 · 후기 290개 · 내일 도착 · 12.22 00:00 마감", url: "https://toss.shopping/_m/dmfmQUHm" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "이어폰·전자기기", name: "필립스 무선 ENC 노이즈캔슬링 블루투스 이어폰 TAT1109 (화이트)", price: "17,900원", unit: "정가 99,000원 81% 할인 · 평점 4.6 · 후기 40개 · 내일 도착 · 30일 내 최저가 · 12.22 00:00 마감", url: "https://toss.shopping/_m/RGTPTftb" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "참기름·식재료", name: "천년참기름 350ml × 1병", price: "8,800원", unit: "100ml당 2,514원 · 정가 25,900원 66% 할인 · 평점 4.6 · 후기 1,028개 · 12.22 00:00 마감", url: "https://toss.shopping/_m/5e0tkHl" },
