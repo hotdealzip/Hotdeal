@@ -271,8 +271,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.21 15:52 기준</span>
-      <span id="countText">총 47개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.21 17:05 기준</span>
+      <span id="countText">총 51개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -302,6 +302,11 @@
 
 <script>
 const DEALS = [
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "우삼겹·구이", name: "더맛 우삼겹 250g × 4개 (총 1kg)", price: "17,900원", unit: "100g당 1,790원 · kg당 17,900원 · 43% 할인 · 평점 4.6 · 후기 879개 · 무료배송 · 내일 도착 · 30일 내 최저가 · 12.22 00:00 마감", url: "https://toss.shopping/_m/RfRzeayk" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "한우·국거리", name: "한우대학 국내산 한우 양지국거리 (냉장) 500g × 1개", price: "18,100원", unit: "100g당 3,620원 · kg당 36,200원 · 41% 할인 · 평점 4.4 · 후기 51개 · 무료배송 · 내일 출발 · 12.22 00:00 마감", url: "https://toss.shopping/_m/h3Q5Jp53" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "세탁세제·대용량", name: "액츠 클린젤 세탁세제 (일반드럼겸용) 3.1L × 4개 (총 12.4L)", price: "22,900원", unit: "통당 5,725원 · L당 1,847원 · 53% 할인 · 평점 4.6 · 후기 1,572개 · 무료배송 · 내일 도착 · 12.22 00:00 마감", url: "https://toss.shopping/_m/b0jbL9Dh" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "커피·콜드브루", name: "웨이크비 콜드브루 원액 브라질 세하도 1L × 1병", price: "6,200원", unit: "L당 6,200원 · 51% 할인 · 평점 4.8 · 후기 6,442개 · 무료배송 · 내일 도착 · 오늘 BEST 10위 · 12.22 00:00 마감", url: "https://toss.shopping/_m/NkSrXjie" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "화장지·생필품", name: "잘풀리는집 퀼팅 화장지 3겹 30m × 24롤 × 3팩 (총 72롤)", price: "28,500원", unit: "롤당 396원 · 53% 할인 · 평점 4.7 · 후기 957개 · 무료배송 · 내일 도착 · 오늘 BEST 5위 · 12.22 00:00 마감", url: "https://toss.shopping/_m/7EEJmzjo" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "닭고기·구이", name: "신우에프에스 국내산 냉장 닭북채 1kg × 1개", price: "9,000원", unit: "kg당 9,000원 · 100g당 900원 · 42% 할인 · 평점 4.6 · 후기 54개 · 내일 출발 · 12.22 00:00 마감", url: "https://toss.shopping/_m/nNRCRNw1" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "제육볶음·양념육", name: "고깃집왕건 고추장 제육볶음 1kg × 1개", price: "10,800원", unit: "kg당 10,800원 · 100g당 1,080원 · 35% 할인 · 평점 4.6 · 후기 664개 · 무료배송 · 내일 도착 · 12.22 00:00 마감", url: "https://toss.shopping/_m/FZpwppp1" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "감자탕·국물", name: "대한민국농수산 착한감자탕 5kg × 1개", price: "17,900원", unit: "kg당 3,580원 · 100g당 358원 · 61% 할인 · 평점 4.5 · 후기 1,572개 · 무료배송 · 내일 도착 · 12.22 00:00 마감", url: "https://toss.shopping/_m/V287jM7" },
@@ -317,7 +322,6 @@ const DEALS = [
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "올리브오일·주방", name: "페페브루노 엑스트라버진 올리브오일 250ml × 4개 (총 1L)", price: "17,000원", unit: "100ml당 1,700원 · 71% 할인 · 12.22 00:00 마감", url: "https://toss.shopping/_m/5TuQLOsf" },
 { cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST 1위", tag: "멸균우유·아침", name: "믈레코비타 아이러브밀크 3.5% 우유 1L × 12개 (총 12L)", price: "15,696원", unit: "1L당 1,308원 · 57% 할인 · 평점 4.8 · 후기 4,734개 · 베스트판매자 · 무료배송 · 내일 출발", url: "https://toss.shopping/_m/jv9EwRCB" },
 { cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST 15위", tag: "생수·무라벨", name: "에브리워터 무라벨 500ml × 40개 (총 20L)", price: "6,870원", unit: "병당 172원 · L당 344원 · 100ml당 34원 · 65% 할인 · 평점 4.8 · 후기 79,104개 · 베스트판매자", url: "https://toss.shopping/_m/rDTssrp1" },
-{ cat: "snack", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "과자·간식", name: "도리토스 나쵸치즈맛 172g × 6개 (총 1,032g)", price: "9,280원", unit: "봉당 1,547원 · 100g당 899원 · 10g당 90원 · 정가 13,440원에서 쿠폰 4,160원 할인 · 후기 14,891개 · 무료배송", url: "https://link.coupang.com/a/jBloKc7BKu" },
 { cat: "drink", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "식혜·전통음료", name: "팔도 밥알없는 비락식혜 175ml × 60개", price: "16,160원", unit: "캔당 269원 · 100ml당 154원 · 46% 할인", url: "https://link.coupang.com/a/jBljD8qSia" },
 { cat: "snack", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "컵라면·야식", name: "농심 사리곰탕면 컵라면 큰사발 111g × 15개", price: "13,940원", unit: "개당 929원 · 100g당 837원", url: "https://link.coupang.com/a/jBlk1BspYO" },
 { cat: "snack", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "시리얼·아침", name: "포스트 콘푸라이트 시리얼 1.1kg × 1개", price: "7,130원", unit: "100g당 648원 · 역대 최저가(직전 7,910원) · 일반회원가 기준(와우회원 6,060원)", url: "https://link.coupang.com/a/jBlmt23ieH" },
