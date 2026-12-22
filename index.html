@@ -271,8 +271,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.22 09:15 기준</span>
-      <span id="countText">총 48개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.22 10:15 기준</span>
+      <span id="countText">총 55개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -302,6 +302,13 @@
 
 <script>
 const DEALS = [
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "안창살·소고기", name: "최씨네 꼬들안창 안창살 600g × 1개", price: "18,900원", unit: "100g당 3,150원 · kg당 31,500원 · 정가 105,600원 82% 할인 · 평점 4.4 · 후기 27개 · 내일 도착 · 30일 내 최저가 · 12.23 00:00 마감", url: "https://toss.shopping/_m/V0abyjuh" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "닭다리·구이", name: "신우에프에스 국내산 냉장 닭통다리 1kg × 1개", price: "9,800원", unit: "kg당 9,800원 · 100g당 980원 · 정가 13,100원 32% 할인 · 평점 4.5 · 후기 185개 · 오늘 출발 · 30일 내 최저가 · 12.23 00:00 마감", url: "https://toss.shopping/_m/7V4mRddt" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "도가니탕·국물", name: "한우 사골로 끓인 도가니탕 500g × 5개", price: "15,900원", unit: "한 팩당 3,180원 · 100g당 636원 · 정가 39,900원 60% 할인 · 평점 4.4 · 후기 321개 · 30일 내 최저가 · 12.23 00:00 마감", url: "https://toss.shopping/_m/NHj9lRK8" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "돼지국밥·한끼", name: "바른 돼지국밥 500g × 5개", price: "14,900원", unit: "한 팩당 2,980원 · 100g당 596원 · 정가 26,900원 44% 할인 · 평점 4.6 · 후기 7,397개 · 내일 도착 · 12.23 00:00 마감", url: "https://toss.shopping/_m/DFM7gmfl" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "왕만두·냉동", name: "유별난 이북식 왕만두 1kg × 2봉 (총 2kg)", price: "17,900원", unit: "100g당 895원 · kg당 8,950원 · 정가 35,000원 48% 할인 · 평점 4.6 · 후기 2,315개 · 내일 도착 · 12.23 00:00 마감", url: "https://toss.shopping/_m/F38HbxZt" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "핸드크림·겨울", name: "아스파시아 플라워 버터 핸드크림 100g × 10개", price: "9,390원", unit: "개당 939원 · 정가 99,000원 90% 할인 · 평점 4.7 · 후기 128개 · 내일 도착 · 30일 내 최저가 · 12.23 00:00 마감", url: "https://toss.shopping/_m/nMphGfw2" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "담요·겨울", name: "무릎담요 밍크극세사 단가라 95x135cm × 1개", price: "6,900원", unit: "정가 18,900원 63% 할인 · 평점 4.3 · 후기 88개 · 내일 도착 · 12.23 00:00 마감", url: "https://toss.shopping/_m/p0ByhI0f" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "삼겹살·구이", name: "대한농부들 일품삼겹 구이용 3kg × 1팩", price: "28,405원", unit: "100g당 947원 · kg당 9,468원 · 정가 81,900원 65% 할인 · 평점 4.5 · 후기 867개 · 내일 도착 · 12.23 00:00 마감", url: "https://toss.shopping/_m/fnZ3febz" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "막창·야식", name: "달구벌 돼지 초벌 막창 350g × 2팩 (총 700g)", price: "12,970원", unit: "100g당 1,853원 · kg당 18,529원 · 정가 21,900원 40% 할인 · 평점 4.6 · 후기 162개 · 추적 기간 내 최저가 · 내일 도착 · 12.23 00:00 마감", url: "https://toss.shopping/_m/FrLH6iB1" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "한우·구이", name: "MARBLIZ 한우 1++ 구이&불고기 모듬 600g × 1개", price: "28,150원", unit: "100g당 4,692원 · kg당 46,917원 · 정가 86,400원 67% 할인 · 평점 4.0 · 후기 205개 · 최저가 근접 · 12.23 00:00 마감", url: "https://toss.shopping/_m/FXglMIu1" },
