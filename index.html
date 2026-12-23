@@ -271,8 +271,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.23 12:25 기준</span>
-      <span id="countText">총 103개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.23 13:30 기준</span>
+      <span id="countText">총 118개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -302,7 +302,22 @@
 
 <script>
 const DEALS = [
-{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "국내산 갈비·정육", name: "농부의정육점 국내산 갈비 1kg × 2개 (총 2kg)", price: "22,600원", unit: "100g당 1,130원 · kg당 11,300원 · 정가 31,000원 27% 할인 · 평점 4.6 · 후기 157개 · 4일 평균 22,025원(최저 19,900원) · 오늘 BEST 81위 · 베스트판매자 · 12.24 00:00 마감", url: "https://toss.shopping/_m/NRxaXYBr" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "생활용품·타월", name: "리르 원데이 포켓 타월 15개입 × 2세트 (총 30개입)", price: "8,400원", unit: "한 세트당 4,200원 · 개당 280원 · 정가 60,000원 86% 할인 · 평점 4.7 · 후기 194개 · 2일차 기록 · 12.24 00:00 마감", url: "https://toss.shopping/_m/3bLzlYL3" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "건강·오메가3", name: "영진약품 초임계 알티지오메가3 퓨어골드 30.96g × 30캡슐 × 5박스", price: "28,900원", unit: "캡슐당 193원 · 정가 450,000원 93% 할인 · 평점 4.6 · 후기 71개 · 13일 평균 41,438원(최저 28,700원) · 최저가 근접 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/Jg5QO6A5" },
+{ cat: "living", best: false, store: "toss", storeLabel: "토스 하루특가", tag: "건강·다이어트", name: "가르시니아 바나바잎 날씬이 60정 × 4박스 (총 240정)", price: "27,900원", unit: "정당 116원 · 정가 200,000원 86% 할인 · 평점 4.5 · 후기 1,878개 · 16일 평균 24,004원(최저 17,650원) · 12.24 00:00 마감", url: "https://toss.shopping/_m/jUPaIO4d" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "단백질 쉐이크·간편식", name: "오늘부터 라이크밀 초코 450g + 바닐라라떼 450g (총 900g)", price: "25,500원", unit: "100g당 2,833원 · 정가 104,000원 75% 할인 · 평점 4.8 · 후기 270개 · 2일차 기록 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/NZsdtoj6" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "두유·음료", name: "이롬 약콩두유 오리지널 190ml × 60개 (총 11,400ml)", price: "21,900원", unit: "팩당 365원 · 100ml당 192원 · 정가 63,000원 65% 할인 · 평점 4.6 · 후기 37개 · 18일 평균 25,643원(최저 21,900원) · 베스트판매자 · 12.24 00:00 마감", url: "https://toss.shopping/_m/XlDe6NA" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "스킨케어·세트", name: "설수련 진 한방 스킨케어 3종 본품 3개 + 휴대용 2개 (1세트)", price: "14,800원", unit: "정가 99,000원 85% 할인 · 평점 4.5 · 후기 3,922개 · 57일 평균 16,002원(최저 13,320원) · 오늘 BEST 28위 · 4종 이상 세트 1위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/rHNwz5Af" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "핸드크림·선물", name: "앙쥬 그레인 헤리티지 5종 핸드크림 세트 50ml × 5개입 × 2세트", price: "11,305원", unit: "한 세트당 5,653원 · 정가 110,000원 89% 할인 · 평점 4.7 · 후기 121개 · 9일 평균 13,067원(최저 10,375원) · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/fkCDOQxw" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "건강·멀티비타민", name: "일양약품 우리가족 멀티비타민 츄어블 60정 × 3개 (총 180정)", price: "10,200원", unit: "정당 57원 · 정가 45,000원 77% 할인 · 평점 4.5 · 후기 310개 · 32일 평균 12,150원(최저 10,200원) · 오늘 BEST 17위 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/vn3pePLn" },
+{ cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "건조과일·간식", name: "달콤파크 라이트슈가 바나나 1.2kg × 3개 (총 3.6kg)", price: "9,500원", unit: "kg당 2,639원 · 100g당 264원 · 정가 31,900원 70% 할인 · 평점 4.8 · 후기 24개 · 1일차 기록 · 오늘 BEST 38위 · 12.24 00:00 마감", url: "https://toss.shopping/_m/P4hXQUzp" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "청소·세정제", name: "리빙업 올인원 다목적 세정제 500ml × 2개 (총 1L)", price: "5,900원", unit: "L당 5,900원 · 정가 39,600원 85% 할인 · 평점 4.7 · 후기 51개 · 2일차 기록 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/PK6s45Ap" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "립밤·겨울", name: "카멕스 모이스처라이징 립밤 클래식 스틱 4.25g × 3개", price: "9,730원", unit: "개당 3,243원 · 정가 15,000원 35% 할인 · 평점 4.7 · 후기 595개 · 25일 평균 9,834원(최저 9,730원) · 보습·케어 립밤 19위 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/PLX0KXx2" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "바디워시", name: "리피트인 딥퍼퓸 모이스처 판테놀 바디워시 화이트머스크 1L × 1개", price: "5,610원", unit: "L당 5,610원 · 정가 10,000원 43% 할인 · 평점 4.6 · 후기 318개 · 1일차 기록 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/hOZ8Aflj" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "겨울·단열", name: "솔루나 히트키퍼 문풍지 20m × 1개", price: "14,400원", unit: "m당 720원 · 정가 29,900원 51% 할인 · 평점 4.9 · 후기 81개 · 14일 평균 14,329원(최저 13,410원) · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/Nk3zX6kv" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "충전기·가전", name: "25W PD 급속충전기 PPS 고속충전기 25W × 1개", price: "5,500원", unit: "정가 17,000원 67% 할인 · 평점 4.6 · 후기 199개 · 24일 평균 6,657원(최저 5,200원) · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/xGlTpE68" },
+{ cat: "snack", best: false, store: "toss", storeLabel: "토스 하루특가", tag: "잼·스프레드", name: "데이웰 저당 저칼로리 백도복숭아잼 270g × 2개", price: "9,900원", unit: "100g당 1,833원 · 정가 17,900원 44% 할인 · 평점 4.8 · 후기 132개 · 4일 평균 9,760원(최저 9,240원) · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/vpWkV4Bk" },
+{ cat: "drink", best: false, store: "toss", storeLabel: "토스 하루특가", tag: "콤부차·음료", name: "선망 콤부차 스위트 4종 체험팩 (복숭아+체리+샤인머스캣+포도) 200g × 10개 × 4팩", price: "11,300원", unit: "정가 20,000원 43% 할인 · 평점 4.8 · 후기 83개 · 3일 평균 10,987원(최저 10,360원) · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/54fyjEPs" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "도가니탕·간편식", name: "도가니탕의 정석 500g × 10입 (총 5kg)", price: "25,400원", unit: "100g당 508원 · 한 팩당 2,540원 · 정가 49,900원 49% 할인 · 평점 5.0 · 후기 3개 · 1일차 기록 · 30일 내 최저가 · 오늘 BEST 36위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/NKr2bauq" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "해산물·새꼬막무침", name: "남해 새꼬막 무침 매콤 300g × 2개 (총 600g)", price: "14,900원", unit: "100g당 2,483원 · 정가 30,000원 50% 할인 · 평점 4.7 · 후기 107개 · 11일 평균 16,691원(최저 14,600원) · 30일 내 최저가 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/tigx5Qug" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "과메기·제철", name: "삼정마켓 손질과메기 10미 20쪽 + 야채 세트", price: "23,900원", unit: "정가 40,000원 40% 할인 · 평점 4.5 · 후기 527개 · 2일 기록(최저 21,740원) · 30일 내 최저가 · 오늘 BEST 84위 · 오늘 출발 · 12.24 00:00 마감", url: "https://toss.shopping/_m/nlaWTNSd" },
