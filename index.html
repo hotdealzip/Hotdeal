@@ -271,8 +271,8 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.23 08:45 기준</span>
-      <span id="countText">총 53개 특가</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.23 09:20 기준</span>
+      <span id="countText">총 61개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
   </header>
@@ -302,6 +302,14 @@
 
 <script>
 const DEALS = [
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "소고기 샤브샤브", name: "채선당 소고기 샤브샤브 895g × 2개 (총 1,790g)", price: "24,900원", unit: "100g당 1,391원 · 정가 36,000원 30% 할인 · 평점 4.8 · 후기 720개 · 11일 평균 29,164원 · 30일 내 최저가 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/LDA0iI5t" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "닭가슴살·고단백", name: "꼬기다 스틱 닭가슴살 5종혼합 100g × 20개", price: "27,900원", unit: "개당 1,395원 · 100g당 1,395원 · 정가 66,000원 57% 할인 · 평점 4.7 · 후기 122개 · 30일 내 최저가 · 8일 평균 31,336원 · 베스트판매자 · 12.24 00:00 마감", url: "https://toss.shopping/_m/7z4a261e" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "훈제 닭다리", name: "훈제 점보 통 닭다리 250g × 10팩 (총 2.5kg)", price: "26,900원", unit: "100g당 1,076원 · 정가 42,900원 37% 할인 · 평점 4.6 · 후기 884개 · 30일 내 최저가 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/lnga7OKw" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "함박·간편식", name: "셰프초이스 트러플 미니 함박 750g × 1개", price: "9,990원", unit: "100g당 1,332원 · 정가 15,900원 37% 할인 · 평점 4.8 · 후기 917개 · 19일 평균 12,091원(최저 9,160원) · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/PBNBwgx1" },
+{ cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "탄산·제로음료", name: "초록매실 스파클링 제로 350ml × 40개", price: "23,700원", unit: "개당 593원 · 100ml당 169원 · 정가 37,800원 37% 할인 · 평점 4.9 · 후기 888개 · 오늘 BEST 18위 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/JJy5c3Mh" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "섬유유연제", name: "수뜰리에 고농축 소프트 섬유유연제 코튼블랑향 2.5L × 4개", price: "8,900원", unit: "L당 890원 · 정가 39,600원 77% 할인 · 평점 4.6 · 후기 13,061개 · 30일 내 최저가 · 오늘 BEST 39위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/BomaTKLr" },
+{ cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "약과·간식", name: "꿀이구마 한입 미니 약과 1kg × 1개", price: "9,300원", unit: "100g당 930원 · 정가 14,900원 37% 할인 · 평점 4.7 · 후기 2,069개 · 오늘 BEST 11위 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/Z6YWEzi" },
+{ cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "식빵·아침", name: "아침에좋은빵 제로슈가 통밀식빵 630g × 2개", price: "7,900원", unit: "100g당 627원 · 정가 27,800원 71% 할인 · 평점 4.3 · 후기 2,190개 · 오늘 BEST 30위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/182w5eEl" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "삼겹살·수육", name: "파파네정육점 통삼겹살 수육용 1kg × 2개 (총 2kg)", price: "17,810원", unit: "100g당 891원 · kg당 8,905원 · 정가 35,600원 49% 할인 · 평점 4.3 · 후기 15,073개 · 20일 평균 19,159원(최저 15,900원) · 오늘 BEST 1위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/ZtzU0pJl" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "돼지고기·뒷고기", name: "농부의 정육점 한돈 뒷고기 500g × 2개 (총 1kg)", price: "9,400원", unit: "100g당 940원 · kg당 9,400원 · 정가 15,900원 40% 할인 · 평점 4.5 · 후기 4,718개 · 오늘 BEST 4위 · 오늘 출발 · 12.24 00:00 마감", url: "https://toss.shopping/_m/fZI3GIl9" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "안창살·소고기", name: "최씨네 꼬들안창 안창살 1kg × 1개", price: "23,900원", unit: "100g당 2,390원 · kg당 23,900원 · 정가 129,600원 81% 할인 · 평점 4.6 · 후기 16개 · 오늘 BEST 47위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/lqDlVGv" },
