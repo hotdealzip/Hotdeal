@@ -271,7 +271,7 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.23 17:30 기준</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.23 18:10 기준</span>
       <span id="countText">총 211개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
@@ -302,6 +302,7 @@
 
 <script>
 const DEALS = [
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "국내산 갈비·정육", name: "농부의정육점 국내산 갈비 1kg × 2개 (총 2kg)", price: "22,600원", unit: "100g당 1,130원 · kg당 11,300원 · 정가 31,000원 27% 할인 · 평점 4.6 · 후기 157개 · 4일 평균 22,025원(최저 19,900원) · 베스트판매자 · 12.24 00:00 마감", url: "https://toss.shopping/_m/NRxaXYBr" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "케이블 정리", name: "실리콘 자석 케이블 타이 11x1.7cm × 10개입", price: "8,000원", unit: "정가 15,000원 46% 할인 · 평점 4.1 · 후기 513개 · 16일 평균 8,039원(최저 6,780원) · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/RyAg2PIc" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "건강·삼백초", name: "삼백초 추출물 180정 × 1개", price: "12,600원", unit: "정가 19,370원 34% 할인 · 평점 4.4 · 후기 203개 · 2일 평균 12,450원(최저 12,300원) · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/hjecVRcz" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "건강·구강유산균", name: "종근당 프로젝트 365 구강유산균 900mg × 30정 × 2박스", price: "19,900원", unit: "정가 53,000원 62% 할인 · 평점 4.6 · 후기 142개 · 1일차 기록 · 지금 30일 내 최저가 · 베스트판매자 · 내일 출발 · 12.24 00:00 마감", url: "https://toss.shopping/_m/HhEHyblf" },
@@ -333,7 +334,6 @@ const DEALS = [
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "헤어에센스", name: "아우페 단백질 컬링 헤어에센스 150ml × 2개", price: "9,800원", unit: "개당 4,900원 · 정가 19,900원 50% 할인 · 평점 4.3 · 후기 421개 · 27일 평균 9,858원(최저 9,160원) · 베스트판매자 · 헤어에센스 3위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/rhBlrGjy" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "양말", name: "JADEPIT 겨울 테리 중목 양말 5종 세트 (멀티컬러)", price: "7,900원", unit: "켤레당 1,580원 · 정가 19,900원 60% 할인 · 평점 4.5 · 후기 273개 · 2일차 기록 · 지금 30일 내 최저가 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/rBRpWfGq" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "텀블러", name: "버브 자이언트 텀블러 1.2L (블랙)", price: "8,800원", unit: "정가 20,900원 57% 할인 · 평점 4.6 · 후기 251개 · 44일 평균 8,820원(최저 8,235원) · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/NlgXhBx7" },
-{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "잠옷·홈웨어", name: "여성 캐릭터 홈웨어 파자마 잠옷 세트 GWD0646 (원컬러·FREE)", price: "8,300원", unit: "정가 32,900원 74% 할인 · 평점 4.3 · 후기 247개 · 3일 평균 8,320원(최저 7,770원) · 지금 30일 내 최저가 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/ftntZaPv" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "가방·백팩", name: "쿠위트 초경량 여성 데일리 백팩 (블랙·L)", price: "18,900원", unit: "정가 50,000원 62% 할인 · 평점 4.4 · 후기 215개 · 6일 평균 18,700원(최저 17,700원) · 지금 30일 내 최저가 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/FAG5SWwm" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "온열찜질기", name: "AMC 황토 맥반석 옥 전기 온열 찜질기 HM-3660 (황토퀼팅)", price: "34,500원", unit: "정가 70,000원 50% 할인 · 평점 4.5 · 후기 190개 · 10일 기록 중 최저가(평균 35,780원) · 지금 30일 내 최저가 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/1lmisJy7" },
 { cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "간식·참마", name: "구운참마 스틱 혼합2종 (참깨+흑임자·360g)", price: "7,900원", unit: "100g당 2,194원 · 정가 14,900원 46% 할인 · 평점 4.5 · 후기 182개 · 4일 평균 7,928원(최저 7,230원) · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/nabg9bPA" },
