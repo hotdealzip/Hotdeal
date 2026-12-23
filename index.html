@@ -271,7 +271,7 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.23 18:35 기준</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.23 22:40 기준</span>
       <span id="countText">총 50개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
@@ -309,7 +309,6 @@ const DEALS = [
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "섬유유연제", name: "수뜰리에 고농축 소프트 섬유유연제 코튼블랑향 2.5L × 4개", price: "8,900원", unit: "L당 890원 · 정가 39,600원 77% 할인 · 평점 4.6 · 후기 13,061개 · 30일 내 최저가 · 오늘 BEST 39위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/BomaTKLr" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "주방세제", name: "수뜰리에 고농축 주방세제 레몬버베너향 2.5L × 4개", price: "10,900원", unit: "L당 1,090원 · 정가 39,600원 72% 할인 · 평점 4.6 · 후기 11,364개 · 오늘 BEST 19위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/dLgK7Zyf" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "스킨케어·세트", name: "설수련 진 한방 스킨케어 3종 본품 3개 + 휴대용 2개 (1세트)", price: "14,800원", unit: "정가 99,000원 85% 할인 · 평점 4.5 · 후기 3,922개 · 57일 평균 16,002원(최저 13,320원) · 오늘 BEST 28위 · 4종 이상 세트 1위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/rHNwz5Af" },
-{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "물티슈·생필품", name: "베베앙 로얄 물티슈 70매 × 10팩", price: "10,400원", unit: "매당 14.9원 · 정가 24,900원 58% 할인 · 평점 4.8 · 후기 4,719개 · 23일 기록 중 최저가 · 오늘 BEST 50위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/v0Wrng3C" },
 { cat: "drink", best: true, store: "toss", storeLabel: "토스 BEST 1위", tag: "멸균우유·아침", name: "믈레코비타 아이러브밀크 3.5% 우유 1L × 12개 (총 12L)", price: "15,696원", unit: "1L당 1,308원 · 57% 할인 · 평점 4.8 · 후기 4,734개 · 베스트판매자 · 무료배송 · 내일 출발", url: "https://toss.shopping/_m/jv9EwRCB" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "구강·가전", name: "란센 휴대용 구강 세정기 HL18650 (화이트)", price: "9,500원", unit: "정가 99,000원 90% 할인 · 평점 4.3 · 후기 2,750개 · 39일 평균 11,938원(최저 7,430원) · 30일 내 최저가 · 오늘 BEST 87위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/F1dTvX6k" },
   { cat: "meat", best: true, store: "coupang", storeLabel: "쿠팡 특가", tag: "닭강정·야식", name: "멕시카나 매콤달콤 닭강정 (냉동) 500g×4개 (총 2kg)", price: "19,350원", unit: "100g당 968원 · 정가 39,960원 와우쿠폰 51% 적용가 · 평점 5 · 후기 28,273개 · 무료배송 · 내일 새벽 도착", url: "https://link.coupang.com/a/juYOULHte0" },
@@ -327,6 +326,7 @@ const DEALS = [
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "수분크림", name: "리르 EGF 디판텐 리페어 크림 150g × 1개", price: "8,900원", unit: "정가 58,000원 84% 할인 · 평점 4.7 · 후기 340개 · 7일 최저가(평균 9,714원) · 데이크림 7위 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/bZLwtPwg" },
 { cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "차량 탈취제", name: "바스 차량용 탈취제 컴팩트 코튼향 140g × 2개", price: "15,100원", unit: "개당 7,550원 · 정가 49,900원 69% 할인 · 평점 4.4 · 후기 1,076개 · 오늘 BEST 4위 · 89일 평균 15,948원(최저 13,860원) · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/FcMnZYUw" },
 { cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "약과·간식", name: "꿀이구마 한입 미니 약과 1kg × 1개", price: "9,300원", unit: "100g당 930원 · 정가 14,900원 37% 할인 · 평점 4.7 · 후기 2,069개 · 오늘 BEST 11위 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/Z6YWEzi" },
+{ cat: "living", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "건강·관절", name: "콘드로이친 콤플렉스 1200mg × 60정 × 3개", price: "29,900원", unit: "정당 166원 · 정가 118,500원 74% 할인 · 평점 4.5 · 후기 901개 · 평균 30,133원(최저 29,600원) · 최저가 근접 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/lpo3xV3D" },
   { cat: "produce", best: true, store: "toss", storeLabel: "토스 BEST", tag: "떡국떡·겨울", name: "푸드앳홈 쌀떡국떡 1kg×2팩 (총 2kg)", price: "7,100원", unit: "1kg당 3,550원 · 100g당 355원 · 34% 할인 · 30일 내 최저가 · 평점 4.5 · 후기 3,839개 · 오늘 출발", url: "https://toss.shopping/_m/FajoJ8y5" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 BEST", tag: "닭갈비·양념육", name: "봄내푸드 춘천닭갈비 500g × 2개 (총 1kg)", price: "9,800원", unit: "100g당 980원 · 55% 할인 · 496원 인하 · 평점 4.6 · 후기 3,023개 · 내일 도착 · BEST", url: "https://toss.shopping/_m/h3hZamka" },
 { cat: "drink", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "탄산·제로음료", name: "초록매실 스파클링 제로 350ml × 40개", price: "23,700원", unit: "개당 593원 · 100ml당 169원 · 정가 37,800원 37% 할인 · 평점 4.9 · 후기 888개 · 오늘 BEST 18위 · 베스트판매자 · 내일 도착 · 12.24 00:00 마감", url: "https://toss.shopping/_m/JJy5c3Mh" },
