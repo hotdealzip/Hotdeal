@@ -271,7 +271,7 @@
       <a class="threads-btn" href="https://www.threads.com/@hotdeal.zip" target="_blank" rel="noopener noreferrer">스레드 보기 →</a>
     </div>
     <div class="meta-row">
-      <span class="live-dot">수시 업데이트 · 2026.12.30 00:42 기준</span>
+      <span class="live-dot">수시 업데이트 · 2026.12.30 08:35 기준</span>
       <span id="countText">총 50개 특가</span>
     </div>
     <div style="margin-top:10px;padding:8px 11px;border-radius:10px;background:rgba(255,230,0,0.08);border:1px solid rgba(255,230,0,0.22);font-size:12px;color:#e2e8f0;">💡 쿠팡에서 <b>'고객님을 위한 상품'</b>이 뜨면 왼쪽 위 <b>[선택한 상품]</b>을 한 번 더 눌러 주세요!</div>
@@ -303,7 +303,7 @@
 <script>
 const DEALS = [
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "염지통닭·구이", name: "계혁명 염지통닭 600g × 4마리", price: "16,700원", unit: "100g당 696원 · 마리당 4,175원 · 정가 30,900원 45% 할인 · 평점 4.6 · 후기 4,437개 · 30일 내 최저가 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/lTBFzXTn" },
-{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "소갈비·구이", name: "고기중독 양념 LA갈비 1kg × 1팩", price: "16,990원", unit: "100g당 1,699원 · 정가 51,000원 66% 할인 · 평점 4.5 · 후기 12,226개 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/Fzy6Kr1a" },
+{ cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "소갈비·구이", name: "고기중독 양념 LA갈비 1kg × 1팩", price: "16,990원", unit: "100g당 1,699원 · 정가 51,000원 66% 할인 · 평점 4.5 · 후기 12,226개 · 30일 내 최저가 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/Fzy6Kr1a" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "돼지갈비·구이", name: "대한민국농수산 뼈없는 한돈 양념갈비 300g × 2팩 (총 600g)", price: "10,960원", unit: "100g당 1,827원 · 팩당 5,480원 · 정가 33,900원 67% 할인 · 평점 4.3 · 후기 2,554개 · 30일 내 최저가 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/pfwEz7Us" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "뒷고기·수육", name: "한돈 뒷고기 1+등급 국내산 500g × 4개 (총 2kg)", price: "19,900원", unit: "100g당 995원 · 개당 4,975원 · 정가 75,000원 73% 할인 · 평점 4.6 · 후기 161개 · 베스트판매자 · 12.31 00:00 마감", url: "https://toss.shopping/_m/jcEWZowh" },
 { cat: "meat", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "돼지구이·구이", name: "광양 돼지 왕구이 600g × 4팩 (총 2.4kg)", price: "21,900원", unit: "100g당 913원 · 팩당 5,475원 · 정가 35,900원 38% 할인 · 평점 4.6 · 후기 56개 · 30일 내 최저가 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/tfsoJ6G7" },
@@ -320,7 +320,7 @@ const DEALS = [
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "참기름·양념", name: "하남댁 전통 참기름 350ml × 4병 (총 1.4L)", price: "19,700원", unit: "100ml당 1,407원 · 병당 4,925원 · 정가 40,000원 50% 할인 · 평점 4.6 · 후기 231개 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/jPTfNCVx" },
 { cat: "produce", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "그릭요거트·유제품", name: "그릭데이 그릭요거트 시그니처 100g × 12개", price: "31,900원", unit: "개당 2,658원 · 100g당 2,658원 · 정가 46,800원 31% 할인 · 평점 4.8 · 후기 143개 · 30일 내 최저가 · 12.31 00:00 마감", url: "https://toss.shopping/_m/ZAZlOsrl" },
 { cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "꿀설기·떡", name: "풍연 꿀설기 50g × 20개", price: "8,500원", unit: "개당 425원 · 100g당 850원 · 정가 20,000원 57% 할인 · 평점 4.5 · 후기 2,666개 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/xjz9daI2" },
-{ cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "떡국떡·떡", name: "소소락 오색 수라상 떡국떡 600g × 3개", price: "9,500원", unit: "개당 3,167원 · 100g당 528원 · 정가 20,900원 54% 할인 · 평점 4.5 · 후기 1,525개 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/5v7TYJil" },
+{ cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "떡국떡·떡", name: "소소락 오색 수라상 떡국떡 600g × 3개", price: "9,500원", unit: "개당 3,167원 · 100g당 528원 · 정가 20,900원 54% 할인 · 평점 4.5 · 후기 1,525개 · 30일 내 최저가 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/5v7TYJil" },
 { cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "치즈크림·간편식", name: "폰타나 파르마 콰트로치즈 크림 430g × 3개", price: "14,360원", unit: "개당 4,787원 · 100g당 1,113원 · 정가 35,940원 60% 할인 · 평점 4.8 · 후기 372개 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/jwf6doIv" },
 { cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "육개장·간편식", name: "교동 육개장 500g × 3개", price: "9,260원", unit: "개당 3,087원 · 100g당 617원 · 정가 16,500원 43% 할인 · 평점 4.5 · 후기 341개 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/hK36gLbz" },
 { cat: "snack", best: true, store: "toss", storeLabel: "토스 하루특가", tag: "도시락김·반찬", name: "삼육김 광천 올리브 녹차김 도시락김 4g × 16봉 × 2개 (총 32봉)", price: "8,900원", unit: "봉당 278원 · 100g당 6,953원 · 정가 16,000원 44% 할인 · 평점 4.7 · 후기 880개 · 30일 내 최저가 · 베스트판매자 · 내일 도착 · 12.31 00:00 마감", url: "https://toss.shopping/_m/lsjWZzXd" },
